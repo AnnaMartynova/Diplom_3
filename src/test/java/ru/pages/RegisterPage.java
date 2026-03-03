@@ -49,6 +49,7 @@ public class RegisterPage extends BasePage {
         clickRegisterButton();
     }
 
+    @Step("Проверка отображения поля 'Имя'")
     public boolean isNameFieldDisplayed() {
         try {
             return driver.findElement(nameField).isDisplayed();
@@ -57,6 +58,7 @@ public class RegisterPage extends BasePage {
         }
     }
 
+    @Step("Проверка отображения поля 'Email'")
     public boolean isEmailFieldDisplayed() {
         try {
             return driver.findElement(emailField).isDisplayed();
@@ -65,6 +67,7 @@ public class RegisterPage extends BasePage {
         }
     }
 
+    @Step("Проверка отображения поля 'Пароль'")
     public boolean isPasswordFieldDisplayed() {
         try {
             return driver.findElement(passwordField).isDisplayed();
@@ -73,6 +76,7 @@ public class RegisterPage extends BasePage {
         }
     }
 
+    @Step("Проверка отображения кнопки 'Зарегистрироваться'")
     public boolean isRegisterButtonDisplayed() {
         try {
             return driver.findElement(registerButton).isDisplayed();
@@ -81,6 +85,7 @@ public class RegisterPage extends BasePage {
         }
     }
 
+    @Step("Проверка отображения ошибки пароля")
     public boolean isPasswordErrorDisplayed() {
         try {
             return driver.findElement(passwordError).isDisplayed();

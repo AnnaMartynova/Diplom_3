@@ -38,6 +38,7 @@ public class LoginPage extends BasePage {
         clickLoginButton();
     }
 
+    @Step("Проверка отображения поля 'Email'")
     public boolean isEmailFieldDisplayed() {
         try {
             return driver.findElement(emailField).isDisplayed();
@@ -46,6 +47,7 @@ public class LoginPage extends BasePage {
         }
     }
 
+    @Step("Проверка отображения поля 'Пароль'")
     public boolean isPasswordFieldDisplayed() {
         try {
             return driver.findElement(passwordField).isDisplayed();
@@ -54,6 +56,7 @@ public class LoginPage extends BasePage {
         }
     }
 
+    @Step("Проверка отображения кнопки 'Войти'")
     public boolean isLoginButtonDisplayed() {
         try {
             return driver.findElement(loginButton).isDisplayed();
@@ -62,10 +65,12 @@ public class LoginPage extends BasePage {
         }
     }
 
+    @Step("Проверка отображения формы входа")
     public boolean isLoginFormDisplayed() {
         return isEmailFieldDisplayed() && isPasswordFieldDisplayed() && isLoginButtonDisplayed();
     }
 
+    @Step("Ожидание загрузки страницы входа")
     public void waitForLoginPageLoaded() {
         wait.until(ExpectedConditions.visibilityOfElementLocated(loginButton));
     }

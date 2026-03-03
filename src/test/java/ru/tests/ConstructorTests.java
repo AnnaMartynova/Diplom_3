@@ -4,12 +4,8 @@ import io.qameta.allure.Description;
 import io.qameta.allure.junit4.DisplayName;
 import org.junit.Assert;
 import org.junit.Test;
-import org.openqa.selenium.By;
-import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.WebDriverWait;
 import ru.base.BaseTest;
 import ru.pages.MainPage;
-
 
 public class ConstructorTests extends BaseTest {
 
@@ -20,10 +16,7 @@ public class ConstructorTests extends BaseTest {
         driver.get(BASE_URL);
 
         MainPage mainPage = new MainPage(driver);
-
-        WebDriverWait wait = new WebDriverWait(driver, 10);
-        wait.until(ExpectedConditions.visibilityOfElementLocated(
-                By.xpath(".//h2[text()='Булки']")));
+        mainPage.waitForPageLoad();
 
         Assert.assertTrue("Раздел 'Булки' не активен по умолчанию",
                 mainPage.isBunsSectionSelected());
@@ -36,12 +29,8 @@ public class ConstructorTests extends BaseTest {
         driver.get(BASE_URL);
 
         MainPage mainPage = new MainPage(driver);
+        mainPage.waitForPageLoad();
         mainPage.clickSaucesSection();
-
-        WebDriverWait wait = new WebDriverWait(driver, 10);
-        wait.until(ExpectedConditions.attributeContains(
-                By.xpath(".//span[text()='Соусы']/parent::div"),
-                "class", "current"));
 
         Assert.assertTrue("Раздел 'Соусы' не активировался",
                 mainPage.isSaucesSectionSelected());
@@ -56,16 +45,32 @@ public class ConstructorTests extends BaseTest {
         driver.get(BASE_URL);
 
         MainPage mainPage = new MainPage(driver);
+        mainPage.waitForPageLoad();
         mainPage.clickFillingsSection();
-
-        WebDriverWait wait = new WebDriverWait(driver, 10);
-        wait.until(ExpectedConditions.attributeContains(
-                By.xpath(".//span[text()='Начинки']/parent::div"),
-                "class", "current"));
 
         Assert.assertTrue("Раздел 'Начинки' не активировался",
                 mainPage.isFillingsSectionSelected());
-        Assert.assertFalse("Раздел 'Соусы' остался активным",
+        Assert.assertFalse("Раздел 'Булки' остался активным",
+                mainPage.isBunsSectionSelected());
+    }
+
+    @Test
+    @DisplayName("Переход к разделу 'Соусы' и обратно к 'Булкам'")
+    @Description("Проверяет возможность переключения между разделами")
+    public void testSwitchBetweenSections() {
+        driver.get(BASE_URL);
+
+        MainPage mainPage = new MainPage(driver);
+        mainPage.waitForPageLoad();
+
+        // Переходим к соусам
+        mainPage.clickSaucesSection();
+        Assert.assertTrue("Раздел 'Соусы' не активировался",
                 mainPage.isSaucesSectionSelected());
+
+        // Возвращаемся к булкам
+        mainPage.clickBunsSection();
+        Assert.assertTrue("Раздел 'Булки' не активировался",
+                mainPage.isBunsSectionSelected());
     }
 }

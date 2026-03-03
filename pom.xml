@@ -137,18 +137,17 @@
                 <configuration>
                     <reportVersion>${allure.version}</reportVersion>
                     <resultsDirectory>${project.build.directory}/allure-results</resultsDirectory>
-                    <reportDirectory>${project.build.directory}/site/allure-report</reportDirectory>
                 </configuration>
             </plugin>
         </plugins>
     </build>
 
-    <!-- Добавляем репозиторий Allure для загрузки плагина -->
+    <!-- Исправленный репозиторий Allure для загрузки плагина -->
     <pluginRepositories>
         <pluginRepository>
             <id>qameta</id>
             <name>Qameta Allure Repository</name>
-            <url>https://dl.bintray.com/qameta/maven</url>
+            <url>https://repo.maven.apache.org/maven2</url>
         </pluginRepository>
     </pluginRepositories>
 </project>

@@ -18,6 +18,7 @@ public class UserClient {
         RestAssured.baseURI = BASE_URL;
     }
 
+
     public Response createUser(User user) {
         Response response = given()
                 .header("Content-type", "application/json")
@@ -40,6 +41,7 @@ public class UserClient {
                 .post(LOGIN_PATH);
     }
 
+
     public Response deleteUser(String accessToken) {
         return given()
                 .header("Content-type", "application/json")
@@ -48,12 +50,14 @@ public class UserClient {
                 .delete(USER_PATH);
     }
 
+
     public Response deleteCurrentUser() {
         if (accessToken == null) {
             return null;
         }
         return deleteUser(accessToken);
     }
+
 
     public String getAccessToken() {
         return accessToken;

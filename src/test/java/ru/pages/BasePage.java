@@ -1,5 +1,6 @@
 package ru.pages;
 
+import io.qameta.allure.Step;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.WebDriverWait;
@@ -16,5 +17,14 @@ public class BasePage {
         driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS);
         this.wait = new WebDriverWait(driver, 15);
         this.js = (JavascriptExecutor) driver;
+    }
+
+    protected WebDriverWait getWait() {
+        return wait;
+    }
+
+    @Step("Ожидание загрузки страницы")
+    public void waitForPageLoad() {
+        js.executeScript("return document.readyState").equals("complete");
     }
 }
