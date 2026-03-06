@@ -1,0 +1,1307 @@
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: /opt/homebrew/Cellar/maven/3.9.11/libexec
+Java version: 24.0.2, vendor: Homebrew, runtime: /opt/homebrew/Cellar/openjdk/24.0.2/libexec/openjdk.jdk/Contents/Home
+Default locale: ru_RU, platform encoding: UTF-8
+OS name: "mac os x", version: "15.5", arch: "aarch64", family: "mac"
+[DEBUG] Created new class realm maven.api
+[DEBUG] Importing foreign packages into class realm maven.api
+[DEBUG]   Imported: javax.annotation.* < plexus.core
+[DEBUG]   Imported: javax.annotation.security.* < plexus.core
+[DEBUG]   Imported: javax.inject.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.artifact < plexus.core
+[DEBUG]   Imported: org.apache.maven.classrealm < plexus.core
+[DEBUG]   Imported: org.apache.maven.cli < plexus.core
+[DEBUG]   Imported: org.apache.maven.configuration < plexus.core
+[DEBUG]   Imported: org.apache.maven.exception < plexus.core
+[DEBUG]   Imported: org.apache.maven.execution < plexus.core
+[DEBUG]   Imported: org.apache.maven.execution.scope < plexus.core
+[DEBUG]   Imported: org.apache.maven.graph < plexus.core
+[DEBUG]   Imported: org.apache.maven.lifecycle < plexus.core
+[DEBUG]   Imported: org.apache.maven.model < plexus.core
+[DEBUG]   Imported: org.apache.maven.monitor < plexus.core
+[DEBUG]   Imported: org.apache.maven.plugin < plexus.core
+[DEBUG]   Imported: org.apache.maven.profiles < plexus.core
+[DEBUG]   Imported: org.apache.maven.project < plexus.core
+[DEBUG]   Imported: org.apache.maven.reporting < plexus.core
+[DEBUG]   Imported: org.apache.maven.repository < plexus.core
+[DEBUG]   Imported: org.apache.maven.rtinfo < plexus.core
+[DEBUG]   Imported: org.apache.maven.settings < plexus.core
+[DEBUG]   Imported: org.apache.maven.toolchain < plexus.core
+[DEBUG]   Imported: org.apache.maven.usability < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.* < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.authentication < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.authorization < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.events < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.observers < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.proxy < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.repository < plexus.core
+[DEBUG]   Imported: org.apache.maven.wagon.resource < plexus.core
+[DEBUG]   Imported: org.codehaus.classworlds < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.* < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.classworlds < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.component < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.configuration < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.container < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.context < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.lifecycle < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.logging < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.personality < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.Xpp3Dom < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlPullParser < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlPullParserException < plexus.core
+[DEBUG]   Imported: org.codehaus.plexus.util.xml.pull.XmlSerializer < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.* < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.artifact < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.collection < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.deployment < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.graph < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.impl < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.installation < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.internal.impl < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.metadata < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.repository < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.resolution < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.spi < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.transfer < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.util < plexus.core
+[DEBUG]   Imported: org.eclipse.aether.version < plexus.core
+[DEBUG]   Imported: org.fusesource.jansi.* < plexus.core
+[DEBUG]   Imported: org.slf4j.* < plexus.core
+[DEBUG]   Imported: org.slf4j.event.* < plexus.core
+[DEBUG]   Imported: org.slf4j.helpers.* < plexus.core
+[DEBUG]   Imported: org.slf4j.spi.* < plexus.core
+[DEBUG] Populating class realm maven.api
+[DEBUG] Created adapter factory; available factories [file-lock, rwlock-local, semaphore-local, noop]; available name mappers [discriminating, file-gav, file-hgav, file-static, gav, static]
+[INFO] Error stacktraces are turned on.
+[DEBUG] Message scheme: color
+[DEBUG] Message styles: debug info warning error success failure strong mojo project
+[DEBUG] Reading global settings from /opt/homebrew/Cellar/maven/3.9.11/libexec/conf/settings.xml
+[DEBUG] Reading user settings from /Users/annamartynova/.m2/settings.xml
+[DEBUG] Reading global toolchains from /opt/homebrew/Cellar/maven/3.9.11/libexec/conf/toolchains.xml
+[DEBUG] Reading user toolchains from /Users/annamartynova/.m2/toolchains.xml
+[DEBUG] Using local repository at /Users/annamartynova/.m2/repository
+[DEBUG] Using manager EnhancedLocalRepositoryManager with priority 10.0 for /Users/annamartynova/.m2/repository
+[INFO] Scanning for projects...
+[DEBUG] Extension realms for project org.example:Diplom_3:jar:1.0-SNAPSHOT: (none)
+[DEBUG] Looking up lifecycle mappings for packaging jar from ClassRealm[plexus.core, parent: null]
+[DEBUG] === REACTOR BUILD PLAN ================================================
+[DEBUG] Project: org.example:Diplom_3:jar:1.0-SNAPSHOT
+[DEBUG] Tasks:   [clean, test]
+[DEBUG] Style:   Regular
+[DEBUG] =======================================================================
+[INFO] 
+[INFO] ------------------------< org.example:Diplom_3 >------------------------
+[INFO] Building Diplom_3 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Creating adapter using nameMapper 'gav' and factory 'rwlock-local'
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] Lifecycle clean -> [pre-clean, clean, post-clean]
+[DEBUG] Lifecycle default -> [validate, initialize, generate-sources, process-sources, generate-resources, process-resources, compile, process-classes, generate-test-sources, process-test-sources, generate-test-resources, process-test-resources, test-compile, process-test-classes, test, prepare-package, package, pre-integration-test, integration-test, post-integration-test, verify, install, deploy]
+[DEBUG] Lifecycle site -> [pre-site, site, post-site, site-deploy]
+[DEBUG] === PROJECT BUILD PLAN ================================================
+[DEBUG] Project:       org.example:Diplom_3:1.0-SNAPSHOT
+[DEBUG] Dependencies (collect): []
+[DEBUG] Dependencies (resolve): [compile, test]
+[DEBUG] Repositories (dependencies): [central (https://repo.maven.apache.org/maven2, default, releases)]
+[DEBUG] Repositories (plugins)     : [qameta (https://dl.bintray.com/qameta/maven, default, releases), central (https://repo.maven.apache.org/maven2, default, releases)]
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-clean-plugin:3.2.0:clean (default-clean)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <directory default-value="${project.build.directory}"/>
+  <excludeDefaultDirectories default-value="false">${maven.clean.excludeDefaultDirectories}</excludeDefaultDirectories>
+  <failOnError default-value="true">${maven.clean.failOnError}</failOnError>
+  <fast default-value="false">${maven.clean.fast}</fast>
+  <fastDir>${maven.clean.fastDir}</fastDir>
+  <fastMode default-value="background">${maven.clean.fastMode}</fastMode>
+  <followSymLinks default-value="false">${maven.clean.followSymLinks}</followSymLinks>
+  <outputDirectory default-value="${project.build.outputDirectory}"/>
+  <reportDirectory default-value="${project.build.outputDirectory}"/>
+  <retryOnError default-value="true">${maven.clean.retryOnError}</retryOnError>
+  <session default-value="${session}"/>
+  <skip default-value="false">${maven.clean.skip}</skip>
+  <testOutputDirectory default-value="${project.build.testOutputDirectory}"/>
+  <verbose>${maven.clean.verbose}</verbose>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-resources-plugin:3.3.1:resources (default-resources)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <addDefaultExcludes default-value="true"/>
+  <buildFilters default-value="${project.build.filters}"/>
+  <encoding default-value="${project.build.sourceEncoding}"/>
+  <escapeWindowsPaths default-value="true"/>
+  <fileNameFiltering default-value="false"/>
+  <includeEmptyDirs default-value="false"/>
+  <outputDirectory default-value="${project.build.outputDirectory}"/>
+  <overwrite default-value="false"/>
+  <project default-value="${project}"/>
+  <resources default-value="${project.resources}"/>
+  <session default-value="${session}"/>
+  <skip default-value="false">${maven.resources.skip}</skip>
+  <supportMultiLineFiltering default-value="false"/>
+  <useBuildFilters default-value="true"/>
+  <useDefaultDelimiters default-value="true"/>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <annotationProcessorPathsUseDepMgmt default-value="false"/>
+  <basedir default-value="${basedir}"/>
+  <buildDirectory default-value="${project.build.directory}"/>
+  <compilePath default-value="${project.compileClasspathElements}"/>
+  <compileSourceRoots default-value="${project.compileSourceRoots}"/>
+  <compilerId default-value="javac">${maven.compiler.compilerId}</compilerId>
+  <compilerReuseStrategy default-value="${reuseCreated}">${maven.compiler.compilerReuseStrategy}</compilerReuseStrategy>
+  <compilerVersion>${maven.compiler.compilerVersion}</compilerVersion>
+  <createMissingPackageInfoClass default-value="true">${maven.compiler.createMissingPackageInfoClass}</createMissingPackageInfoClass>
+  <debug default-value="true">${maven.compiler.debug}</debug>
+  <debugFileName default-value="javac"/>
+  <debuglevel>${maven.compiler.debuglevel}</debuglevel>
+  <enablePreview default-value="false">${maven.compiler.enablePreview}</enablePreview>
+  <encoding default-value="${project.build.sourceEncoding}">${encoding}</encoding>
+  <executable>${maven.compiler.executable}</executable>
+  <failOnError default-value="true">${maven.compiler.failOnError}</failOnError>
+  <failOnWarning default-value="false">${maven.compiler.failOnWarning}</failOnWarning>
+  <fileExtensions default-value="class,jar"/>
+  <forceJavacCompilerUse default-value="false">${maven.compiler.forceJavacCompilerUse}</forceJavacCompilerUse>
+  <forceLegacyJavacApi default-value="false">${maven.compiler.forceLegacyJavacApi}</forceLegacyJavacApi>
+  <fork default-value="false">${maven.compiler.fork}</fork>
+  <generatedSourcesDirectory default-value="${project.build.directory}/generated-sources/annotations"/>
+  <implicit>${maven.compiler.implicit}</implicit>
+  <maxmem>${maven.compiler.maxmem}</maxmem>
+  <meminitial>${maven.compiler.meminitial}</meminitial>
+  <mojoExecution default-value="${mojoExecution}"/>
+  <optimize default-value="false">${maven.compiler.optimize}</optimize>
+  <outputDirectory default-value="${project.build.outputDirectory}">${maven.compiler.outputDirectory}</outputDirectory>
+  <outputTimestamp default-value="${project.build.outputTimestamp}"/>
+  <parameters default-value="false">${maven.compiler.parameters}</parameters>
+  <proc>${maven.compiler.proc}</proc>
+  <project default-value="${project}"/>
+  <projectArtifact default-value="${project.artifact}"/>
+  <release>${maven.compiler.release}</release>
+  <session default-value="${session}"/>
+  <showCompilationChanges default-value="false">${maven.compiler.showCompilationChanges}</showCompilationChanges>
+  <showDeprecation default-value="false">${maven.compiler.showDeprecation}</showDeprecation>
+  <showWarnings default-value="true">${maven.compiler.showWarnings}</showWarnings>
+  <skipMain>${maven.main.skip}</skipMain>
+  <skipMultiThreadWarning default-value="false">${maven.compiler.skipMultiThreadWarning}</skipMultiThreadWarning>
+  <source default-value="1.8">${maven.compiler.source}</source>
+  <staleMillis default-value="0">${lastModGranularityMs}</staleMillis>
+  <target default-value="1.8">${maven.compiler.target}</target>
+  <useIncrementalCompilation default-value="true">${maven.compiler.useIncrementalCompilation}</useIncrementalCompilation>
+  <verbose default-value="false">${maven.compiler.verbose}</verbose>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-resources-plugin:3.3.1:testResources (default-testResources)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <addDefaultExcludes default-value="true"/>
+  <buildFilters default-value="${project.build.filters}"/>
+  <encoding default-value="${project.build.sourceEncoding}"/>
+  <escapeWindowsPaths default-value="true"/>
+  <fileNameFiltering default-value="false"/>
+  <includeEmptyDirs default-value="false"/>
+  <outputDirectory default-value="${project.build.testOutputDirectory}"/>
+  <overwrite default-value="false"/>
+  <project default-value="${project}"/>
+  <resources default-value="${project.testResources}"/>
+  <session default-value="${session}"/>
+  <skip default-value="false">${maven.test.skip}</skip>
+  <supportMultiLineFiltering default-value="false"/>
+  <useBuildFilters default-value="true"/>
+  <useDefaultDelimiters default-value="true"/>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-compiler-plugin:3.13.0:testCompile (default-testCompile)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <annotationProcessorPathsUseDepMgmt default-value="false"/>
+  <basedir default-value="${basedir}"/>
+  <buildDirectory default-value="${project.build.directory}"/>
+  <compileSourceRoots default-value="${project.testCompileSourceRoots}"/>
+  <compilerId default-value="javac">${maven.compiler.compilerId}</compilerId>
+  <compilerReuseStrategy default-value="${reuseCreated}">${maven.compiler.compilerReuseStrategy}</compilerReuseStrategy>
+  <compilerVersion>${maven.compiler.compilerVersion}</compilerVersion>
+  <createMissingPackageInfoClass default-value="true">${maven.compiler.createMissingPackageInfoClass}</createMissingPackageInfoClass>
+  <debug default-value="true">${maven.compiler.debug}</debug>
+  <debugFileName default-value="javac-test"/>
+  <debuglevel>${maven.compiler.debuglevel}</debuglevel>
+  <enablePreview default-value="false">${maven.compiler.enablePreview}</enablePreview>
+  <encoding default-value="${project.build.sourceEncoding}">${encoding}</encoding>
+  <executable>${maven.compiler.executable}</executable>
+  <failOnError default-value="true">${maven.compiler.failOnError}</failOnError>
+  <failOnWarning default-value="false">${maven.compiler.failOnWarning}</failOnWarning>
+  <fileExtensions default-value="class,jar"/>
+  <forceJavacCompilerUse default-value="false">${maven.compiler.forceJavacCompilerUse}</forceJavacCompilerUse>
+  <forceLegacyJavacApi default-value="false">${maven.compiler.forceLegacyJavacApi}</forceLegacyJavacApi>
+  <fork default-value="false">${maven.compiler.fork}</fork>
+  <generatedTestSourcesDirectory default-value="${project.build.directory}/generated-test-sources/test-annotations"/>
+  <implicit>${maven.compiler.implicit}</implicit>
+  <maxmem>${maven.compiler.maxmem}</maxmem>
+  <meminitial>${maven.compiler.meminitial}</meminitial>
+  <mojoExecution default-value="${mojoExecution}"/>
+  <optimize default-value="false">${maven.compiler.optimize}</optimize>
+  <outputDirectory default-value="${project.build.testOutputDirectory}"/>
+  <outputTimestamp default-value="${project.build.outputTimestamp}"/>
+  <parameters default-value="false">${maven.compiler.parameters}</parameters>
+  <proc>${maven.compiler.proc}</proc>
+  <project default-value="${project}"/>
+  <release>${maven.compiler.release}</release>
+  <session default-value="${session}"/>
+  <showCompilationChanges default-value="false">${maven.compiler.showCompilationChanges}</showCompilationChanges>
+  <showDeprecation default-value="false">${maven.compiler.showDeprecation}</showDeprecation>
+  <showWarnings default-value="true">${maven.compiler.showWarnings}</showWarnings>
+  <skip>${maven.test.skip}</skip>
+  <skipMultiThreadWarning default-value="false">${maven.compiler.skipMultiThreadWarning}</skipMultiThreadWarning>
+  <source default-value="1.8">${maven.compiler.source}</source>
+  <staleMillis default-value="0">${lastModGranularityMs}</staleMillis>
+  <target default-value="1.8">${maven.compiler.target}</target>
+  <testPath default-value="${project.testClasspathElements}"/>
+  <testRelease>${maven.compiler.testRelease}</testRelease>
+  <testSource>${maven.compiler.testSource}</testSource>
+  <testTarget>${maven.compiler.testTarget}</testTarget>
+  <useIncrementalCompilation default-value="true">${maven.compiler.useIncrementalCompilation}</useIncrementalCompilation>
+  <useModulePath default-value="true"/>
+  <verbose default-value="false">${maven.compiler.verbose}</verbose>
+</configuration>
+[DEBUG] -----------------------------------------------------------------------
+[DEBUG] Goal:          org.apache.maven.plugins:maven-surefire-plugin:3.0.0-M9:test (default-test)
+[DEBUG] Style:         Regular
+[DEBUG] Configuration: <?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <additionalClasspathElements>${maven.test.additionalClasspath}</additionalClasspathElements>
+  <argLine>-javaagent:&quot;${settings.localRepository}/org/aspectj/aspectjweaver/1.9.19/aspectjweaver-1.9.19.jar&quot;
+                        -Dfile.encoding=UTF-8</argLine>
+  <basedir default-value="${basedir}"/>
+  <childDelegation default-value="false">${childDelegation}</childDelegation>
+  <classesDirectory default-value="${project.build.outputDirectory}"/>
+  <classpathDependencyExcludes>${maven.test.dependency.excludes}</classpathDependencyExcludes>
+  <debugForkedProcess>${maven.surefire.debug}</debugForkedProcess>
+  <dependenciesToScan>${dependenciesToScan}</dependenciesToScan>
+  <disableXmlReport default-value="false">${disableXmlReport}</disableXmlReport>
+  <enableAssertions default-value="true">${enableAssertions}</enableAssertions>
+  <enableProcessChecker>${surefire.enableProcessChecker}</enableProcessChecker>
+  <encoding default-value="${project.reporting.outputEncoding}">${surefire.encoding}</encoding>
+  <excludeJUnit5Engines>${surefire.excludeJUnit5Engines}</excludeJUnit5Engines>
+  <excludedEnvironmentVariables>${surefire.excludedEnvironmentVariables}</excludedEnvironmentVariables>
+  <excludedGroups>${excludedGroups}</excludedGroups>
+  <excludes>${surefire.excludes}</excludes>
+  <excludesFile>${surefire.excludesFile}</excludesFile>
+  <failIfNoSpecifiedTests default-value="true">${surefire.failIfNoSpecifiedTests}</failIfNoSpecifiedTests>
+  <failIfNoTests default-value="false">${failIfNoTests}</failIfNoTests>
+  <failOnFlakeCount default-value="0">${surefire.failOnFlakeCount}</failOnFlakeCount>
+  <forkCount default-value="1">${forkCount}</forkCount>
+  <forkNode>${surefire.forkNode}</forkNode>
+  <forkedProcessExitTimeoutInSeconds default-value="30">${surefire.exitTimeout}</forkedProcessExitTimeoutInSeconds>
+  <forkedProcessTimeoutInSeconds>${surefire.timeout}</forkedProcessTimeoutInSeconds>
+  <groups>${groups}</groups>
+  <includeJUnit5Engines>${surefire.includeJUnit5Engines}</includeJUnit5Engines>
+  <includes>
+    <include>**/*Test.java</include>
+    <include>**/*Tests.java</include>${surefire.includes}</includes>
+  <includesFile>${surefire.includesFile}</includesFile>
+  <junitArtifactName default-value="junit:junit">${junitArtifactName}</junitArtifactName>
+  <jvm>${jvm}</jvm>
+  <localRepository default-value="${localRepository}"/>
+  <objectFactory>${objectFactory}</objectFactory>
+  <parallel>${parallel}</parallel>
+  <parallelMavenExecution default-value="${session.parallel}"/>
+  <parallelOptimized default-value="true">${parallelOptimized}</parallelOptimized>
+  <parallelTestsTimeoutForcedInSeconds>${surefire.parallel.forcedTimeout}</parallelTestsTimeoutForcedInSeconds>
+  <parallelTestsTimeoutInSeconds>${surefire.parallel.timeout}</parallelTestsTimeoutInSeconds>
+  <perCoreThreadCount default-value="true">${perCoreThreadCount}</perCoreThreadCount>
+  <pluginArtifactMap>${plugin.artifactMap}</pluginArtifactMap>
+  <pluginDescriptor default-value="${plugin}"/>
+  <printSummary default-value="true">${surefire.printSummary}</printSummary>
+  <project default-value="${project}"/>
+  <projectArtifactMap>${project.artifactMap}</projectArtifactMap>
+  <projectBuildDirectory default-value="${project.build.directory}"/>
+  <projectRemoteRepositories default-value="${project.remoteArtifactRepositories}"/>
+  <redirectTestOutputToFile default-value="false">${maven.test.redirectTestOutputToFile}</redirectTestOutputToFile>
+  <remoteRepositories default-value="${project.pluginArtifactRepositories}"/>
+  <reportFormat default-value="brief">${surefire.reportFormat}</reportFormat>
+  <reportNameSuffix default-value="">${surefire.reportNameSuffix}</reportNameSuffix>
+  <reportsDirectory default-value="${project.build.directory}/surefire-reports"/>
+  <rerunFailingTestsCount default-value="0">${surefire.rerunFailingTestsCount}</rerunFailingTestsCount>
+  <reuseForks default-value="true">${reuseForks}</reuseForks>
+  <runOrder default-value="filesystem">${surefire.runOrder}</runOrder>
+  <runOrderRandomSeed>${surefire.runOrder.random.seed}</runOrderRandomSeed>
+  <session default-value="${session}"/>
+  <shutdown default-value="exit">${surefire.shutdown}</shutdown>
+  <skip default-value="false">${maven.test.skip}</skip>
+  <skipAfterFailureCount default-value="0">${surefire.skipAfterFailureCount}</skipAfterFailureCount>
+  <skipExec>${maven.test.skip.exec}</skipExec>
+  <skipTests default-value="false">${skipTests}</skipTests>
+  <suiteXmlFiles>${surefire.suiteXmlFiles}</suiteXmlFiles>
+  <systemPropertiesFile>${surefire.systemPropertiesFile}</systemPropertiesFile>
+  <systemPropertyVariables>
+    <allure.results.directory>/Users/annamartynova/IdeaProjects/Diplom_3/target/allure-results</allure.results.directory>
+  </systemPropertyVariables>
+  <tempDir default-value="surefire">${tempDir}</tempDir>
+  <test>${test}</test>
+  <testClassesDirectory default-value="${project.build.testOutputDirectory}"/>
+  <testFailureIgnore default-value="false">false</testFailureIgnore>
+  <testNGArtifactName default-value="org.testng:testng">${testNGArtifactName}</testNGArtifactName>
+  <testSourceDirectory default-value="${project.build.testSourceDirectory}"/>
+  <threadCount>${threadCount}</threadCount>
+  <threadCountClasses default-value="0">${threadCountClasses}</threadCountClasses>
+  <threadCountMethods default-value="0">${threadCountMethods}</threadCountMethods>
+  <threadCountSuites default-value="0">${threadCountSuites}</threadCountSuites>
+  <trimStackTrace default-value="false">${trimStackTrace}</trimStackTrace>
+  <useFile default-value="true">${surefire.useFile}</useFile>
+  <useManifestOnlyJar default-value="true">${surefire.useManifestOnlyJar}</useManifestOnlyJar>
+  <useModulePath default-value="true">${surefire.useModulePath}</useModulePath>
+  <useSystemClassLoader default-value="true">${surefire.useSystemClassLoader}</useSystemClassLoader>
+  <useUnlimitedThreads default-value="false">${useUnlimitedThreads}</useUnlimitedThreads>
+  <workingDirectory>${basedir}</workingDirectory>
+</configuration>
+[DEBUG] =======================================================================
+[DEBUG] Using mirror maven-default-http-blocker (http://0.0.0.0/) for apache.snapshots (http://repository.apache.org/snapshots).
+[DEBUG] Using mirror maven-default-http-blocker (http://0.0.0.0/) for codehaus-snapshots (http://nexus.codehaus.org/snapshots/).
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=360542, ConflictMarker.markTime=146167, ConflictMarker.nodeCount=176, ConflictIdSorter.graphTime=205959, ConflictIdSorter.topsortTime=127500, ConflictIdSorter.conflictIdCount=67, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=3204875, ConflictResolver.conflictItemCount=152, DfDependencyCollector.collectTime=147976709, DfDependencyCollector.transformTime=4623541}
+[DEBUG] org.example:Diplom_3:jar:1.0-SNAPSHOT
+[DEBUG]    junit:junit:jar:4.13.2:test
+[DEBUG]       org.hamcrest:hamcrest-core:jar:1.3:test
+[DEBUG]    org.projectlombok:lombok:jar:1.18.30:provided
+[DEBUG]    org.slf4j:slf4j-simple:jar:2.0.9:test
+[DEBUG]       org.slf4j:slf4j-api:jar:2.0.9:test
+[DEBUG]    org.seleniumhq.selenium:selenium-java:jar:3.141.59:compile
+[DEBUG]       org.seleniumhq.selenium:selenium-api:jar:3.141.59:compile
+[DEBUG]       org.seleniumhq.selenium:selenium-chrome-driver:jar:3.141.59:compile
+[DEBUG]       org.seleniumhq.selenium:selenium-edge-driver:jar:3.141.59:compile
+[DEBUG]       org.seleniumhq.selenium:selenium-firefox-driver:jar:3.141.59:compile
+[DEBUG]       org.seleniumhq.selenium:selenium-ie-driver:jar:3.141.59:compile
+[DEBUG]       org.seleniumhq.selenium:selenium-opera-driver:jar:3.141.59:compile
+[DEBUG]       org.seleniumhq.selenium:selenium-remote-driver:jar:3.141.59:compile
+[DEBUG]       org.seleniumhq.selenium:selenium-safari-driver:jar:3.141.59:compile
+[DEBUG]       org.seleniumhq.selenium:selenium-support:jar:3.141.59:compile
+[DEBUG]       net.bytebuddy:byte-buddy:jar:1.8.15:compile
+[DEBUG]       org.apache.commons:commons-exec:jar:1.3:compile
+[DEBUG]       com.google.guava:guava:jar:25.0-jre:compile
+[DEBUG]          com.google.code.findbugs:jsr305:jar:1.3.9:compile
+[DEBUG]          org.checkerframework:checker-compat-qual:jar:2.0.0:compile
+[DEBUG]          com.google.errorprone:error_prone_annotations:jar:2.1.3:compile
+[DEBUG]          com.google.j2objc:j2objc-annotations:jar:1.1:compile
+[DEBUG]          org.codehaus.mojo:animal-sniffer-annotations:jar:1.14:compile
+[DEBUG]       com.squareup.okhttp3:okhttp:jar:3.11.0:compile
+[DEBUG]       com.squareup.okio:okio:jar:1.14.0:compile
+[DEBUG]    io.github.bonigarcia:webdrivermanager:jar:5.6.2:test
+[DEBUG]       com.google.code.gson:gson:jar:2.10.1:test
+[DEBUG]       com.github.docker-java:docker-java:jar:3.3.4:test
+[DEBUG]          com.github.docker-java:docker-java-core:jar:3.3.4:test
+[DEBUG]             com.github.docker-java:docker-java-api:jar:3.3.4:test
+[DEBUG]                com.fasterxml.jackson.core:jackson-annotations:jar:2.10.3:test
+[DEBUG]             commons-io:commons-io:jar:2.13.0:test
+[DEBUG]             com.fasterxml.jackson.core:jackson-databind:jar:2.10.3:test
+[DEBUG]                com.fasterxml.jackson.core:jackson-core:jar:2.10.3:test
+[DEBUG]             org.bouncycastle:bcpkix-jdk18on:jar:1.76:test
+[DEBUG]                org.bouncycastle:bcprov-jdk18on:jar:1.76:test
+[DEBUG]                org.bouncycastle:bcutil-jdk18on:jar:1.76:test
+[DEBUG]          org.slf4j:jcl-over-slf4j:jar:1.7.30:test
+[DEBUG]       com.github.docker-java:docker-java-transport-httpclient5:jar:3.3.4:test
+[DEBUG]          com.github.docker-java:docker-java-transport:jar:3.3.4:test
+[DEBUG]          net.java.dev.jna:jna:jar:5.13.0:test
+[DEBUG]       org.brotli:dec:jar:0.1.2:test
+[DEBUG]       org.apache.commons:commons-lang3:jar:3.13.0:test
+[DEBUG]       org.apache.commons:commons-compress:jar:1.24.0:test
+[DEBUG]       org.apache.httpcomponents.client5:httpclient5:jar:5.2.1:test
+[DEBUG]          org.apache.httpcomponents.core5:httpcore5:jar:5.2:test
+[DEBUG]          org.apache.httpcomponents.core5:httpcore5-h2:jar:5.2:test
+[DEBUG]    io.rest-assured:rest-assured:jar:5.3.0:test
+[DEBUG]       org.apache.groovy:groovy:jar:4.0.6:test
+[DEBUG]       org.apache.groovy:groovy-xml:jar:4.0.6:test
+[DEBUG]       org.apache.httpcomponents:httpclient:jar:4.5.13:test
+[DEBUG]          org.apache.httpcomponents:httpcore:jar:4.4.13:test
+[DEBUG]          commons-logging:commons-logging:jar:1.2:test
+[DEBUG]          commons-codec:commons-codec:jar:1.11:test
+[DEBUG]       org.apache.httpcomponents:httpmime:jar:4.5.13:test
+[DEBUG]       org.hamcrest:hamcrest:jar:2.1:test
+[DEBUG]       org.ccil.cowan.tagsoup:tagsoup:jar:1.2.1:test
+[DEBUG]       io.rest-assured:xml-path:jar:5.3.0:test
+[DEBUG]    io.rest-assured:json-path:jar:5.3.0:test
+[DEBUG]       org.apache.groovy:groovy-json:jar:4.0.6:test
+[DEBUG]       io.rest-assured:rest-assured-common:jar:5.3.0:test
+[DEBUG]    io.qameta.allure:allure-junit4:jar:2.21.0:test
+[DEBUG]       io.qameta.allure:allure-java-commons:jar:2.21.0:test
+[DEBUG]          io.qameta.allure:allure-model:jar:2.21.0:test
+[DEBUG]    io.qameta.allure:allure-rest-assured:jar:2.21.0:test
+[DEBUG]       io.qameta.allure:allure-attachments:jar:2.21.0:test
+[DEBUG]          org.freemarker:freemarker:jar:2.3.31:test
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ Diplom_3 ---
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=11208, ConflictMarker.markTime=33333, ConflictMarker.nodeCount=3, ConflictIdSorter.graphTime=30291, ConflictIdSorter.topsortTime=5500, ConflictIdSorter.conflictIdCount=3, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=58667, ConflictResolver.conflictItemCount=3, DfDependencyCollector.collectTime=6588458, DfDependencyCollector.transformTime=146917}
+[DEBUG] org.apache.maven.plugins:maven-clean-plugin:jar:3.2.0
+[DEBUG]    org.apache.maven.shared:maven-shared-utils:jar:3.3.4:compile
+[DEBUG]       commons-io:commons-io:jar:2.6:compile
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-clean-plugin:3.2.0
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-clean-plugin:3.2.0
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-clean-plugin:3.2.0
+[DEBUG]   Included: org.apache.maven.plugins:maven-clean-plugin:jar:3.2.0
+[DEBUG]   Included: org.apache.maven.shared:maven-shared-utils:jar:3.3.4
+[DEBUG]   Included: commons-io:commons-io:jar:2.6
+[DEBUG] Loading mojo org.apache.maven.plugins:maven-clean-plugin:3.2.0:clean from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-clean-plugin:3.2.0, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@5bc2b487]
+[DEBUG] Configuring mojo execution 'org.apache.maven.plugins:maven-clean-plugin:3.2.0:clean:default-clean' with basic configurator -->
+[DEBUG]   (f) directory = /Users/annamartynova/IdeaProjects/Diplom_3/target
+[DEBUG]   (f) excludeDefaultDirectories = false
+[DEBUG]   (f) failOnError = true
+[DEBUG]   (f) fast = false
+[DEBUG]   (f) fastMode = background
+[DEBUG]   (f) followSymLinks = false
+[DEBUG]   (f) outputDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target/classes
+[DEBUG]   (f) reportDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target/classes
+[DEBUG]   (f) retryOnError = true
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@79d9214d
+[DEBUG]   (f) skip = false
+[DEBUG]   (f) testOutputDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes
+[DEBUG] -- end configuration --
+[INFO] Deleting /Users/annamartynova/IdeaProjects/Diplom_3/target
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/surefire-reports/TEST-ru.tests.LoginTests.xml
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/surefire-reports/TEST-ru.tests.RegistrationTests.xml
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/surefire-reports/ru.tests.RegistrationTests.txt
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/surefire-reports/ru.tests.LoginTests.txt
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/surefire-reports/TEST-ru.tests.ConstructorTests.xml
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/surefire-reports/ru.tests.ConstructorTests.txt
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/surefire-reports
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/generated-test-sources/test-annotations
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/generated-test-sources
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/maven-status/maven-compiler-plugin/compile/default-compile
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/maven-status/maven-compiler-plugin/compile
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/maven-status/maven-compiler-plugin/testCompile
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/maven-status/maven-compiler-plugin
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/maven-status
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/classes/ru/stellarburgers/helpers/UserDataGenerator.class
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/classes/ru/stellarburgers/helpers
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/classes/ru/stellarburgers/models/User.class
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/classes/ru/stellarburgers/models
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/classes/ru/stellarburgers
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/classes/ru
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/classes
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/generated-sources/annotations
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/generated-sources
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru/base/BaseTest.class
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru/base
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru/pages/LoginPage.class
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru/pages/ForgotPasswordPage.class
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru/pages/MainPage.class
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru/pages/RegisterPage.class
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru/pages/BasePage.class
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru/pages
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru/tests/RegistrationTests.class
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru/tests/LoginTests.class
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru/tests/ConstructorTests.class
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru/tests
+[INFO] Deleting file /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru/clients/UserClient.class
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru/clients
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes/ru
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes
+[INFO] Deleting directory /Users/annamartynova/IdeaProjects/Diplom_3/target
+[DEBUG] Skipping non-existing directory /Users/annamartynova/IdeaProjects/Diplom_3/target/classes
+[DEBUG] Skipping non-existing directory /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes
+[DEBUG] Skipping non-existing directory /Users/annamartynova/IdeaProjects/Diplom_3/target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ Diplom_3 ---
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=17500, ConflictMarker.markTime=10917, ConflictMarker.nodeCount=13, ConflictIdSorter.graphTime=18625, ConflictIdSorter.topsortTime=6542, ConflictIdSorter.conflictIdCount=9, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=87417, ConflictResolver.conflictItemCount=13, DfDependencyCollector.collectTime=14968458, DfDependencyCollector.transformTime=150125}
+[DEBUG] org.apache.maven.plugins:maven-resources-plugin:jar:3.3.1
+[DEBUG]    org.codehaus.plexus:plexus-interpolation:jar:1.26:runtime
+[DEBUG]    org.codehaus.plexus:plexus-utils:jar:3.5.1:compile
+[DEBUG]    org.apache.maven.shared:maven-filtering:jar:3.3.1:compile
+[DEBUG]       javax.inject:javax.inject:jar:1:compile
+[DEBUG]       org.slf4j:slf4j-api:jar:1.7.36:compile
+[DEBUG]       org.sonatype.plexus:plexus-build-api:jar:0.0.7:compile
+[DEBUG]    commons-io:commons-io:jar:2.11.0:compile
+[DEBUG]    org.apache.commons:commons-lang3:jar:3.12.0:compile
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1
+[DEBUG]   Included: org.apache.maven.plugins:maven-resources-plugin:jar:3.3.1
+[DEBUG]   Included: org.codehaus.plexus:plexus-interpolation:jar:1.26
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:3.5.1
+[DEBUG]   Included: org.apache.maven.shared:maven-filtering:jar:3.3.1
+[DEBUG]   Included: org.sonatype.plexus:plexus-build-api:jar:0.0.7
+[DEBUG]   Included: commons-io:commons-io:jar:2.11.0
+[DEBUG]   Included: org.apache.commons:commons-lang3:jar:3.12.0
+[DEBUG] Loading mojo org.apache.maven.plugins:maven-resources-plugin:3.3.1:resources from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@5bc2b487]
+[DEBUG] Configuring mojo execution 'org.apache.maven.plugins:maven-resources-plugin:3.3.1:resources:default-resources' with basic configurator -->
+[DEBUG]   (f) addDefaultExcludes = true
+[DEBUG]   (f) buildFilters = []
+[DEBUG]   (f) encoding = UTF-8
+[DEBUG]   (f) escapeWindowsPaths = true
+[DEBUG]   (f) fileNameFiltering = false
+[DEBUG]   (s) includeEmptyDirs = false
+[DEBUG]   (s) outputDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target/classes
+[DEBUG]   (s) overwrite = false
+[DEBUG]   (f) project = MavenProject: org.example:Diplom_3:1.0-SNAPSHOT @ /Users/annamartynova/IdeaProjects/Diplom_3/pom.xml
+[DEBUG]   (s) resources = [Resource {targetPath: null, filtering: false, FileSet {directory: /Users/annamartynova/IdeaProjects/Diplom_3/src/main/resources, PatternSet [includes: {}, excludes: {}]}}]
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@79d9214d
+[DEBUG]   (f) skip = false
+[DEBUG]   (f) supportMultiLineFiltering = false
+[DEBUG]   (f) useBuildFilters = true
+[DEBUG]   (s) useDefaultDelimiters = true
+[DEBUG] -- end configuration --
+[DEBUG] properties used:
+[DEBUG] allure.version: 2.21.0
+[DEBUG] apple.awt.application.name: Launcher
+[DEBUG] aspectj.version: 1.9.19
+[DEBUG] classworlds.conf: /opt/homebrew/Cellar/maven/3.9.11/libexec/bin/m2.conf
+[DEBUG] env.COMMAND_MODE: unix2003
+[DEBUG] env.FIG_TERM: 1
+[DEBUG] env.HOME: /Users/annamartynova
+[DEBUG] env.IJ_RESTARTER_LOG: /Users/annamartynova/Library/Logs/JetBrains/IdeaIC2025.2/restarter.log
+[DEBUG] env.JAVA_HOME: /opt/homebrew/opt/openjdk/libexec/openjdk.jdk/Contents/Home
+[DEBUG] env.LC_CTYPE: UTF-8
+[DEBUG] env.LOGNAME: annamartynova
+[DEBUG] env.MAVEN_CMD_LINE_ARGS:  clean test -X
+[DEBUG] env.MAVEN_PROJECTBASEDIR: /Users/annamartynova/IdeaProjects/Diplom_3
+[DEBUG] env.OLDPWD: /Users/annamartynova/IdeaProjects/Diplom_3
+[DEBUG] env.PATH: /Users/annamartynova/Desktop/allure-2.9.0/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/homebrew/bin
+[DEBUG] env.PROCESS_LAUNCHED_BY_CW: 1
+[DEBUG] env.PROCESS_LAUNCHED_BY_Q: 1
+[DEBUG] env.PWD: /Users/annamartynova/IdeaProjects/Diplom_3
+[DEBUG] env.SHELL: /bin/zsh
+[DEBUG] env.SHLVL: 1
+[DEBUG] env.SSH_AUTH_SOCK: /private/tmp/com.apple.launchd.n0n2uTgp3b/Listeners
+[DEBUG] env.TERM: xterm-256color
+[DEBUG] env.TERMINAL_EMULATOR: JetBrains-JediTerm
+[DEBUG] env.TERM_SESSION_ID: f3e9967d-d876-43bc-a3c8-2b2b2d333aa5
+[DEBUG] env.TMPDIR: /var/folders/r3/692_yb3d0pnf94cl7ybl_6pm0000gn/T/
+[DEBUG] env.USER: annamartynova
+[DEBUG] env.XPC_FLAGS: 0x0
+[DEBUG] env.XPC_SERVICE_NAME: 0
+[DEBUG] env.__CFBundleIdentifier: com.jetbrains.intellij.ce
+[DEBUG] env.__CF_USER_TEXT_ENCODING: 0x1F5:0x7:0x31
+[DEBUG] file.encoding: UTF-8
+[DEBUG] file.separator: /
+[DEBUG] ftp.nonProxyHosts: local|*.local|169.254/16|*.169.254/16
+[DEBUG] http.nonProxyHosts: local|*.local|169.254/16|*.169.254/16
+[DEBUG] java.class.path: /opt/homebrew/Cellar/maven/3.9.11/libexec/boot/plexus-classworlds-2.9.0.jar
+[DEBUG] java.class.version: 68.0
+[DEBUG] java.home: /opt/homebrew/Cellar/openjdk/24.0.2/libexec/openjdk.jdk/Contents/Home
+[DEBUG] java.io.tmpdir: /var/folders/r3/692_yb3d0pnf94cl7ybl_6pm0000gn/T/
+[DEBUG] java.library.path: /Users/annamartynova/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.
+[DEBUG] java.runtime.name: OpenJDK Runtime Environment
+[DEBUG] java.runtime.version: 24.0.2
+[DEBUG] java.specification.name: Java Platform API Specification
+[DEBUG] java.specification.vendor: Oracle Corporation
+[DEBUG] java.specification.version: 24
+[DEBUG] java.vendor: Homebrew
+[DEBUG] java.vendor.url: https://github.com/Homebrew/homebrew-core/issues
+[DEBUG] java.vendor.url.bug: https://github.com/Homebrew/homebrew-core/issues
+[DEBUG] java.vendor.version: Homebrew
+[DEBUG] java.version: 24.0.2
+[DEBUG] java.version.date: 2025-07-15
+[DEBUG] java.vm.compressedOopsMode: Zero based
+[DEBUG] java.vm.info: mixed mode, sharing
+[DEBUG] java.vm.name: OpenJDK 64-Bit Server VM
+[DEBUG] java.vm.specification.name: Java Virtual Machine Specification
+[DEBUG] java.vm.specification.vendor: Oracle Corporation
+[DEBUG] java.vm.specification.version: 24
+[DEBUG] java.vm.vendor: Homebrew
+[DEBUG] java.vm.version: 24.0.2
+[DEBUG] jdk.debug: release
+[DEBUG] junit.version: 4.13.2
+[DEBUG] library.jansi.path: /opt/homebrew/Cellar/maven/3.9.11/libexec/lib/jansi-native
+[DEBUG] line.separator: 
+
+[DEBUG] maven.build.timestamp: 2026-02-27T13:33:59Z
+[DEBUG] maven.build.version: Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+[DEBUG] maven.compiler.source: 11
+[DEBUG] maven.compiler.target: 11
+[DEBUG] maven.conf: /opt/homebrew/Cellar/maven/3.9.11/libexec/conf
+[DEBUG] maven.home: /opt/homebrew/Cellar/maven/3.9.11/libexec
+[DEBUG] maven.multiModuleProjectDirectory: /Users/annamartynova/IdeaProjects/Diplom_3
+[DEBUG] maven.surefire.version: 3.0.0-M9
+[DEBUG] maven.version: 3.9.11
+[DEBUG] native.encoding: UTF-8
+[DEBUG] os.arch: aarch64
+[DEBUG] os.name: Mac OS X
+[DEBUG] os.version: 15.5
+[DEBUG] path.separator: :
+[DEBUG] project.baseUri: file:/Users/annamartynova/IdeaProjects/Diplom_3/
+[DEBUG] project.build.sourceEncoding: UTF-8
+[DEBUG] rest-assured.version: 5.3.0
+[DEBUG] selenium.version: 3.141.59
+[DEBUG] socksNonProxyHosts: local|*.local|169.254/16|*.169.254/16
+[DEBUG] stderr.encoding: UTF-8
+[DEBUG] stdout.encoding: UTF-8
+[DEBUG] sun.arch.data.model: 64
+[DEBUG] sun.boot.library.path: /opt/homebrew/Cellar/openjdk/24.0.2/libexec/openjdk.jdk/Contents/Home/lib
+[DEBUG] sun.cpu.endian: little
+[DEBUG] sun.io.unicode.encoding: UnicodeBig
+[DEBUG] sun.java.command: org.codehaus.plexus.classworlds.launcher.Launcher clean test -X
+[DEBUG] sun.java.launcher: SUN_STANDARD
+[DEBUG] sun.jnu.encoding: UTF-8
+[DEBUG] sun.management.compiler: HotSpot 64-Bit Tiered Compilers
+[DEBUG] user.country: RU
+[DEBUG] user.dir: /Users/annamartynova/IdeaProjects/Diplom_3
+[DEBUG] user.home: /Users/annamartynova
+[DEBUG] user.language: ru
+[DEBUG] user.name: annamartynova
+[DEBUG] webdrivermanager.version: 5.6.2
+[DEBUG] Using 'UTF-8' encoding to copy filtered resources.
+[DEBUG] Using 'UTF-8' encoding to copy filtered properties files.
+[DEBUG] resource with targetPath null
+directory /Users/annamartynova/IdeaProjects/Diplom_3/src/main/resources
+excludes []
+includes []
+[DEBUG] ignoreDelta true
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[DEBUG] no user filter components
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ Diplom_3 ---
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=22625, ConflictMarker.markTime=13291, ConflictMarker.nodeCount=22, ConflictIdSorter.graphTime=14667, ConflictIdSorter.topsortTime=8500, ConflictIdSorter.conflictIdCount=14, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=133333, ConflictResolver.conflictItemCount=22, DfDependencyCollector.collectTime=19099916, DfDependencyCollector.transformTime=206959}
+[DEBUG] org.apache.maven.plugins:maven-compiler-plugin:jar:3.13.0
+[DEBUG]    org.apache.maven.shared:maven-shared-utils:jar:3.4.2:compile
+[DEBUG]       org.slf4j:slf4j-api:jar:1.7.36:compile
+[DEBUG]       commons-io:commons-io:jar:2.11.0:compile
+[DEBUG]    org.apache.maven.shared:maven-shared-incremental:jar:1.1:compile
+[DEBUG]    org.codehaus.plexus:plexus-java:jar:1.2.0:compile
+[DEBUG]       org.ow2.asm:asm:jar:9.6:compile
+[DEBUG]       com.thoughtworks.qdox:qdox:jar:2.0.3:compile
+[DEBUG]    org.codehaus.plexus:plexus-compiler-api:jar:2.15.0:compile
+[DEBUG]    org.codehaus.plexus:plexus-compiler-manager:jar:2.15.0:compile
+[DEBUG]       javax.inject:javax.inject:jar:1:compile
+[DEBUG]       org.codehaus.plexus:plexus-xml:jar:3.0.0:compile (version managed from default)
+[DEBUG]    org.codehaus.plexus:plexus-compiler-javac:jar:2.15.0:runtime
+[DEBUG]    org.codehaus.plexus:plexus-utils:jar:4.0.0:compile
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.13.0
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.13.0
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-compiler-plugin:3.13.0
+[DEBUG]   Included: org.apache.maven.plugins:maven-compiler-plugin:jar:3.13.0
+[DEBUG]   Included: org.apache.maven.shared:maven-shared-utils:jar:3.4.2
+[DEBUG]   Included: commons-io:commons-io:jar:2.11.0
+[DEBUG]   Included: org.apache.maven.shared:maven-shared-incremental:jar:1.1
+[DEBUG]   Included: org.codehaus.plexus:plexus-java:jar:1.2.0
+[DEBUG]   Included: org.ow2.asm:asm:jar:9.6
+[DEBUG]   Included: com.thoughtworks.qdox:qdox:jar:2.0.3
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-api:jar:2.15.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-manager:jar:2.15.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-xml:jar:3.0.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-compiler-javac:jar:2.15.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-utils:jar:4.0.0
+[DEBUG] Loading mojo org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-compiler-plugin:3.13.0, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@5bc2b487]
+[DEBUG] Configuring mojo execution 'org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile:default-compile' with basic configurator -->
+[DEBUG]   (f) annotationProcessorPathsUseDepMgmt = false
+[DEBUG]   (f) basedir = /Users/annamartynova/IdeaProjects/Diplom_3
+[DEBUG]   (f) buildDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target
+[DEBUG]   (f) compilePath = [/Users/annamartynova/IdeaProjects/Diplom_3/target/classes, /Users/annamartynova/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-java/3.141.59/selenium-java-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-api/3.141.59/selenium-api-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/3.141.59/selenium-chrome-driver-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/3.141.59/selenium-edge-driver-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/3.141.59/selenium-firefox-driver-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/3.141.59/selenium-ie-driver-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-opera-driver/3.141.59/selenium-opera-driver-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/3.141.59/selenium-remote-driver-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/3.141.59/selenium-safari-driver-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-support/3.141.59/selenium-support-3.141.59.jar, /Users/annamartynova/.m2/repository/net/bytebuddy/byte-buddy/1.8.15/byte-buddy-1.8.15.jar, /Users/annamartynova/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar, /Users/annamartynova/.m2/repository/com/google/guava/guava/25.0-jre/guava-25.0-jre.jar, /Users/annamartynova/.m2/repository/com/google/code/findbugs/jsr305/1.3.9/jsr305-1.3.9.jar, /Users/annamartynova/.m2/repository/org/checkerframework/checker-compat-qual/2.0.0/checker-compat-qual-2.0.0.jar, /Users/annamartynova/.m2/repository/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.jar, /Users/annamartynova/.m2/repository/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar, /Users/annamartynova/.m2/repository/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar, /Users/annamartynova/.m2/repository/com/squareup/okhttp3/okhttp/3.11.0/okhttp-3.11.0.jar, /Users/annamartynova/.m2/repository/com/squareup/okio/okio/1.14.0/okio-1.14.0.jar]
+[DEBUG]   (f) compileSourceRoots = [/Users/annamartynova/IdeaProjects/Diplom_3/src/main/java]
+[DEBUG]   (f) compilerId = javac
+[DEBUG]   (f) createMissingPackageInfoClass = true
+[DEBUG]   (f) debug = true
+[DEBUG]   (f) debugFileName = javac
+[DEBUG]   (f) enablePreview = false
+[DEBUG]   (f) encoding = UTF-8
+[DEBUG]   (f) failOnError = true
+[DEBUG]   (f) failOnWarning = false
+[DEBUG]   (f) fileExtensions = [jar, class]
+[DEBUG]   (f) forceJavacCompilerUse = false
+[DEBUG]   (f) forceLegacyJavacApi = false
+[DEBUG]   (f) fork = false
+[DEBUG]   (f) generatedSourcesDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target/generated-sources/annotations
+[DEBUG]   (f) mojoExecution = org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile {execution: default-compile}
+[DEBUG]   (f) optimize = false
+[DEBUG]   (f) outputDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target/classes
+[DEBUG]   (f) parameters = false
+[DEBUG]   (f) project = MavenProject: org.example:Diplom_3:1.0-SNAPSHOT @ /Users/annamartynova/IdeaProjects/Diplom_3/pom.xml
+[DEBUG]   (f) projectArtifact = org.example:Diplom_3:jar:1.0-SNAPSHOT
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@79d9214d
+[DEBUG]   (f) showCompilationChanges = false
+[DEBUG]   (f) showDeprecation = false
+[DEBUG]   (f) showWarnings = true
+[DEBUG]   (f) skipMultiThreadWarning = false
+[DEBUG]   (f) source = 11
+[DEBUG]   (f) staleMillis = 0
+[DEBUG]   (s) target = 11
+[DEBUG]   (f) useIncrementalCompilation = true
+[DEBUG]   (f) verbose = false
+[DEBUG] -- end configuration --
+[DEBUG] Using compiler 'javac'.
+[DEBUG] Adding /Users/annamartynova/IdeaProjects/Diplom_3/target/generated-sources/annotations to compile source roots:
+  /Users/annamartynova/IdeaProjects/Diplom_3/src/main/java
+[DEBUG] New compile source roots:
+  /Users/annamartynova/IdeaProjects/Diplom_3/src/main/java
+  /Users/annamartynova/IdeaProjects/Diplom_3/target/generated-sources/annotations
+[DEBUG] CompilerReuseStrategy: reuseCreated
+[DEBUG] useIncrementalCompilation enabled
+[INFO] 	Stale source detected: /Users/annamartynova/IdeaProjects/Diplom_3/src/main/java/ru/stellarburgers/helpers/UserDataGenerator.java
+[INFO] 	Stale source detected: /Users/annamartynova/IdeaProjects/Diplom_3/src/main/java/ru/stellarburgers/models/User.java
+[INFO] 	Input tree files (+): /Users/annamartynova/IdeaProjects/Diplom_3/src/main/java/ru/stellarburgers/helpers/UserDataGenerator.java
+[INFO] 	Input tree files (+): /Users/annamartynova/IdeaProjects/Diplom_3/src/main/java/ru/stellarburgers/models/User.java
+[INFO] Recompiling the module because of changed source code.
+[DEBUG] Classpath:
+[DEBUG]  /Users/annamartynova/IdeaProjects/Diplom_3/target/classes
+[DEBUG]  /Users/annamartynova/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-java/3.141.59/selenium-java-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-api/3.141.59/selenium-api-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/3.141.59/selenium-chrome-driver-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/3.141.59/selenium-edge-driver-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/3.141.59/selenium-firefox-driver-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/3.141.59/selenium-ie-driver-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-opera-driver/3.141.59/selenium-opera-driver-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/3.141.59/selenium-remote-driver-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/3.141.59/selenium-safari-driver-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-support/3.141.59/selenium-support-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/net/bytebuddy/byte-buddy/1.8.15/byte-buddy-1.8.15.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/google/guava/guava/25.0-jre/guava-25.0-jre.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/google/code/findbugs/jsr305/1.3.9/jsr305-1.3.9.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/checkerframework/checker-compat-qual/2.0.0/checker-compat-qual-2.0.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/squareup/okhttp3/okhttp/3.11.0/okhttp-3.11.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/squareup/okio/okio/1.14.0/okio-1.14.0.jar
+[DEBUG] Source roots:
+[DEBUG]  /Users/annamartynova/IdeaProjects/Diplom_3/src/main/java
+[DEBUG]  /Users/annamartynova/IdeaProjects/Diplom_3/target/generated-sources/annotations
+[DEBUG] Command line options:
+[DEBUG] -d /Users/annamartynova/IdeaProjects/Diplom_3/target/classes -classpath /Users/annamartynova/IdeaProjects/Diplom_3/target/classes:/Users/annamartynova/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-java/3.141.59/selenium-java-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-api/3.141.59/selenium-api-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/3.141.59/selenium-chrome-driver-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/3.141.59/selenium-edge-driver-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/3.141.59/selenium-firefox-driver-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/3.141.59/selenium-ie-driver-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-opera-driver/3.141.59/selenium-opera-driver-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/3.141.59/selenium-remote-driver-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/3.141.59/selenium-safari-driver-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-support/3.141.59/selenium-support-3.141.59.jar:/Users/annamartynova/.m2/repository/net/bytebuddy/byte-buddy/1.8.15/byte-buddy-1.8.15.jar:/Users/annamartynova/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/annamartynova/.m2/repository/com/google/guava/guava/25.0-jre/guava-25.0-jre.jar:/Users/annamartynova/.m2/repository/com/google/code/findbugs/jsr305/1.3.9/jsr305-1.3.9.jar:/Users/annamartynova/.m2/repository/org/checkerframework/checker-compat-qual/2.0.0/checker-compat-qual-2.0.0.jar:/Users/annamartynova/.m2/repository/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.jar:/Users/annamartynova/.m2/repository/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar:/Users/annamartynova/.m2/repository/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar:/Users/annamartynova/.m2/repository/com/squareup/okhttp3/okhttp/3.11.0/okhttp-3.11.0.jar:/Users/annamartynova/.m2/repository/com/squareup/okio/okio/1.14.0/okio-1.14.0.jar: -sourcepath /Users/annamartynova/IdeaProjects/Diplom_3/src/main/java:/Users/annamartynova/IdeaProjects/Diplom_3/target/generated-sources/annotations: -s /Users/annamartynova/IdeaProjects/Diplom_3/target/generated-sources/annotations -g -target 11 -source 11 -encoding UTF-8 -XDuseUnsharedTable=true
+[DEBUG] incrementalBuildHelper#beforeRebuildExecution
+[INFO] Compiling 2 source files with javac [debug target 11] to target/classes
+[DEBUG] incrementalBuildHelper#afterRebuildExecution
+[WARNING] location of system modules is not set in conjunction with -source 11
+  not setting the location of system modules may lead to class files that cannot run on JDK 11
+    --release 11 is recommended instead of -source 11 -target 11 because it sets the location of system modules automatically
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ Diplom_3 ---
+[DEBUG] Loading mojo org.apache.maven.plugins:maven-resources-plugin:3.3.1:testResources from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-resources-plugin:3.3.1, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@5bc2b487]
+[DEBUG] Configuring mojo execution 'org.apache.maven.plugins:maven-resources-plugin:3.3.1:testResources:default-testResources' with basic configurator -->
+[DEBUG]   (f) addDefaultExcludes = true
+[DEBUG]   (f) buildFilters = []
+[DEBUG]   (f) encoding = UTF-8
+[DEBUG]   (f) escapeWindowsPaths = true
+[DEBUG]   (f) fileNameFiltering = false
+[DEBUG]   (s) includeEmptyDirs = false
+[DEBUG]   (s) outputDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes
+[DEBUG]   (s) overwrite = false
+[DEBUG]   (f) project = MavenProject: org.example:Diplom_3:1.0-SNAPSHOT @ /Users/annamartynova/IdeaProjects/Diplom_3/pom.xml
+[DEBUG]   (s) resources = [Resource {targetPath: null, filtering: false, FileSet {directory: /Users/annamartynova/IdeaProjects/Diplom_3/src/test/resources, PatternSet [includes: {}, excludes: {}]}}]
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@79d9214d
+[DEBUG]   (f) skip = false
+[DEBUG]   (f) supportMultiLineFiltering = false
+[DEBUG]   (f) useBuildFilters = true
+[DEBUG]   (s) useDefaultDelimiters = true
+[DEBUG] -- end configuration --
+[DEBUG] properties used:
+[DEBUG] allure.version: 2.21.0
+[DEBUG] apple.awt.application.name: Launcher
+[DEBUG] aspectj.version: 1.9.19
+[DEBUG] classworlds.conf: /opt/homebrew/Cellar/maven/3.9.11/libexec/bin/m2.conf
+[DEBUG] env.COMMAND_MODE: unix2003
+[DEBUG] env.FIG_TERM: 1
+[DEBUG] env.HOME: /Users/annamartynova
+[DEBUG] env.IJ_RESTARTER_LOG: /Users/annamartynova/Library/Logs/JetBrains/IdeaIC2025.2/restarter.log
+[DEBUG] env.JAVA_HOME: /opt/homebrew/opt/openjdk/libexec/openjdk.jdk/Contents/Home
+[DEBUG] env.LC_CTYPE: UTF-8
+[DEBUG] env.LOGNAME: annamartynova
+[DEBUG] env.MAVEN_CMD_LINE_ARGS:  clean test -X
+[DEBUG] env.MAVEN_PROJECTBASEDIR: /Users/annamartynova/IdeaProjects/Diplom_3
+[DEBUG] env.OLDPWD: /Users/annamartynova/IdeaProjects/Diplom_3
+[DEBUG] env.PATH: /Users/annamartynova/Desktop/allure-2.9.0/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/homebrew/bin
+[DEBUG] env.PROCESS_LAUNCHED_BY_CW: 1
+[DEBUG] env.PROCESS_LAUNCHED_BY_Q: 1
+[DEBUG] env.PWD: /Users/annamartynova/IdeaProjects/Diplom_3
+[DEBUG] env.SHELL: /bin/zsh
+[DEBUG] env.SHLVL: 1
+[DEBUG] env.SSH_AUTH_SOCK: /private/tmp/com.apple.launchd.n0n2uTgp3b/Listeners
+[DEBUG] env.TERM: xterm-256color
+[DEBUG] env.TERMINAL_EMULATOR: JetBrains-JediTerm
+[DEBUG] env.TERM_SESSION_ID: f3e9967d-d876-43bc-a3c8-2b2b2d333aa5
+[DEBUG] env.TMPDIR: /var/folders/r3/692_yb3d0pnf94cl7ybl_6pm0000gn/T/
+[DEBUG] env.USER: annamartynova
+[DEBUG] env.XPC_FLAGS: 0x0
+[DEBUG] env.XPC_SERVICE_NAME: 0
+[DEBUG] env.__CFBundleIdentifier: com.jetbrains.intellij.ce
+[DEBUG] env.__CF_USER_TEXT_ENCODING: 0x1F5:0x7:0x31
+[DEBUG] file.encoding: UTF-8
+[DEBUG] file.separator: /
+[DEBUG] ftp.nonProxyHosts: local|*.local|169.254/16|*.169.254/16
+[DEBUG] http.nonProxyHosts: local|*.local|169.254/16|*.169.254/16
+[DEBUG] java.class.path: /opt/homebrew/Cellar/maven/3.9.11/libexec/boot/plexus-classworlds-2.9.0.jar
+[DEBUG] java.class.version: 68.0
+[DEBUG] java.home: /opt/homebrew/Cellar/openjdk/24.0.2/libexec/openjdk.jdk/Contents/Home
+[DEBUG] java.io.tmpdir: /var/folders/r3/692_yb3d0pnf94cl7ybl_6pm0000gn/T/
+[DEBUG] java.library.path: /Users/annamartynova/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.
+[DEBUG] java.runtime.name: OpenJDK Runtime Environment
+[DEBUG] java.runtime.version: 24.0.2
+[DEBUG] java.specification.name: Java Platform API Specification
+[DEBUG] java.specification.vendor: Oracle Corporation
+[DEBUG] java.specification.version: 24
+[DEBUG] java.vendor: Homebrew
+[DEBUG] java.vendor.url: https://github.com/Homebrew/homebrew-core/issues
+[DEBUG] java.vendor.url.bug: https://github.com/Homebrew/homebrew-core/issues
+[DEBUG] java.vendor.version: Homebrew
+[DEBUG] java.version: 24.0.2
+[DEBUG] java.version.date: 2025-07-15
+[DEBUG] java.vm.compressedOopsMode: Zero based
+[DEBUG] java.vm.info: mixed mode, sharing
+[DEBUG] java.vm.name: OpenJDK 64-Bit Server VM
+[DEBUG] java.vm.specification.name: Java Virtual Machine Specification
+[DEBUG] java.vm.specification.vendor: Oracle Corporation
+[DEBUG] java.vm.specification.version: 24
+[DEBUG] java.vm.vendor: Homebrew
+[DEBUG] java.vm.version: 24.0.2
+[DEBUG] jdk.debug: release
+[DEBUG] junit.version: 4.13.2
+[DEBUG] library.jansi.path: /opt/homebrew/Cellar/maven/3.9.11/libexec/lib/jansi-native
+[DEBUG] line.separator: 
+
+[DEBUG] maven.build.timestamp: 2026-02-27T13:33:59Z
+[DEBUG] maven.build.version: Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+[DEBUG] maven.compiler.source: 11
+[DEBUG] maven.compiler.target: 11
+[DEBUG] maven.conf: /opt/homebrew/Cellar/maven/3.9.11/libexec/conf
+[DEBUG] maven.home: /opt/homebrew/Cellar/maven/3.9.11/libexec
+[DEBUG] maven.multiModuleProjectDirectory: /Users/annamartynova/IdeaProjects/Diplom_3
+[DEBUG] maven.surefire.version: 3.0.0-M9
+[DEBUG] maven.version: 3.9.11
+[DEBUG] native.encoding: UTF-8
+[DEBUG] os.arch: aarch64
+[DEBUG] os.name: Mac OS X
+[DEBUG] os.version: 15.5
+[DEBUG] path.separator: :
+[DEBUG] project.baseUri: file:/Users/annamartynova/IdeaProjects/Diplom_3/
+[DEBUG] project.build.sourceEncoding: UTF-8
+[DEBUG] rest-assured.version: 5.3.0
+[DEBUG] selenium.version: 3.141.59
+[DEBUG] socksNonProxyHosts: local|*.local|169.254/16|*.169.254/16
+[DEBUG] stderr.encoding: UTF-8
+[DEBUG] stdout.encoding: UTF-8
+[DEBUG] sun.arch.data.model: 64
+[DEBUG] sun.boot.library.path: /opt/homebrew/Cellar/openjdk/24.0.2/libexec/openjdk.jdk/Contents/Home/lib
+[DEBUG] sun.cpu.endian: little
+[DEBUG] sun.io.unicode.encoding: UnicodeBig
+[DEBUG] sun.java.command: org.codehaus.plexus.classworlds.launcher.Launcher clean test -X
+[DEBUG] sun.java.launcher: SUN_STANDARD
+[DEBUG] sun.jnu.encoding: UTF-8
+[DEBUG] sun.management.compiler: HotSpot 64-Bit Tiered Compilers
+[DEBUG] user.country: RU
+[DEBUG] user.dir: /Users/annamartynova/IdeaProjects/Diplom_3
+[DEBUG] user.home: /Users/annamartynova
+[DEBUG] user.language: ru
+[DEBUG] user.name: annamartynova
+[DEBUG] webdrivermanager.version: 5.6.2
+[DEBUG] Using 'UTF-8' encoding to copy filtered resources.
+[DEBUG] Using 'UTF-8' encoding to copy filtered properties files.
+[DEBUG] resource with targetPath null
+directory /Users/annamartynova/IdeaProjects/Diplom_3/src/test/resources
+excludes []
+includes []
+[INFO] skip non existing resourceDirectory /Users/annamartynova/IdeaProjects/Diplom_3/src/test/resources
+[DEBUG] no user filter components
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ Diplom_3 ---
+[DEBUG] Loading mojo org.apache.maven.plugins:maven-compiler-plugin:3.13.0:testCompile from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-compiler-plugin:3.13.0, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@5bc2b487]
+[DEBUG] Configuring mojo execution 'org.apache.maven.plugins:maven-compiler-plugin:3.13.0:testCompile:default-testCompile' with basic configurator -->
+[DEBUG]   (f) annotationProcessorPathsUseDepMgmt = false
+[DEBUG]   (f) basedir = /Users/annamartynova/IdeaProjects/Diplom_3
+[DEBUG]   (f) buildDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target
+[DEBUG]   (f) compileSourceRoots = [/Users/annamartynova/IdeaProjects/Diplom_3/src/test/java]
+[DEBUG]   (f) compilerId = javac
+[DEBUG]   (f) createMissingPackageInfoClass = true
+[DEBUG]   (f) debug = true
+[DEBUG]   (f) debugFileName = javac-test
+[DEBUG]   (f) enablePreview = false
+[DEBUG]   (f) encoding = UTF-8
+[DEBUG]   (f) failOnError = true
+[DEBUG]   (f) failOnWarning = false
+[DEBUG]   (f) fileExtensions = [jar, class]
+[DEBUG]   (f) forceJavacCompilerUse = false
+[DEBUG]   (f) forceLegacyJavacApi = false
+[DEBUG]   (f) fork = false
+[DEBUG]   (f) generatedTestSourcesDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target/generated-test-sources/test-annotations
+[DEBUG]   (f) mojoExecution = org.apache.maven.plugins:maven-compiler-plugin:3.13.0:testCompile {execution: default-testCompile}
+[DEBUG]   (f) optimize = false
+[DEBUG]   (f) outputDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes
+[DEBUG]   (f) parameters = false
+[DEBUG]   (f) project = MavenProject: org.example:Diplom_3:1.0-SNAPSHOT @ /Users/annamartynova/IdeaProjects/Diplom_3/pom.xml
+[DEBUG]   (f) session = org.apache.maven.execution.MavenSession@79d9214d
+[DEBUG]   (f) showCompilationChanges = false
+[DEBUG]   (f) showDeprecation = false
+[DEBUG]   (f) showWarnings = true
+[DEBUG]   (f) skipMultiThreadWarning = false
+[DEBUG]   (f) source = 11
+[DEBUG]   (f) staleMillis = 0
+[DEBUG]   (s) target = 11
+[DEBUG]   (f) testPath = [/Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes, /Users/annamartynova/IdeaProjects/Diplom_3/target/classes, /Users/annamartynova/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar, /Users/annamartynova/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar, /Users/annamartynova/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar, /Users/annamartynova/.m2/repository/org/slf4j/slf4j-simple/2.0.9/slf4j-simple-2.0.9.jar, /Users/annamartynova/.m2/repository/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-java/3.141.59/selenium-java-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-api/3.141.59/selenium-api-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/3.141.59/selenium-chrome-driver-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/3.141.59/selenium-edge-driver-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/3.141.59/selenium-firefox-driver-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/3.141.59/selenium-ie-driver-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-opera-driver/3.141.59/selenium-opera-driver-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/3.141.59/selenium-remote-driver-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/3.141.59/selenium-safari-driver-3.141.59.jar, /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-support/3.141.59/selenium-support-3.141.59.jar, /Users/annamartynova/.m2/repository/net/bytebuddy/byte-buddy/1.8.15/byte-buddy-1.8.15.jar, /Users/annamartynova/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar, /Users/annamartynova/.m2/repository/com/google/guava/guava/25.0-jre/guava-25.0-jre.jar, /Users/annamartynova/.m2/repository/com/google/code/findbugs/jsr305/1.3.9/jsr305-1.3.9.jar, /Users/annamartynova/.m2/repository/org/checkerframework/checker-compat-qual/2.0.0/checker-compat-qual-2.0.0.jar, /Users/annamartynova/.m2/repository/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.jar, /Users/annamartynova/.m2/repository/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar, /Users/annamartynova/.m2/repository/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar, /Users/annamartynova/.m2/repository/com/squareup/okhttp3/okhttp/3.11.0/okhttp-3.11.0.jar, /Users/annamartynova/.m2/repository/com/squareup/okio/okio/1.14.0/okio-1.14.0.jar, /Users/annamartynova/.m2/repository/io/github/bonigarcia/webdrivermanager/5.6.2/webdrivermanager-5.6.2.jar, /Users/annamartynova/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar, /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java/3.3.4/docker-java-3.3.4.jar, /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-core/3.3.4/docker-java-core-3.3.4.jar, /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-api/3.3.4/docker-java-api-3.3.4.jar, /Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar, /Users/annamartynova/.m2/repository/commons-io/commons-io/2.13.0/commons-io-2.13.0.jar, /Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar, /Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar, /Users/annamartynova/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar, /Users/annamartynova/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar, /Users/annamartynova/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar, /Users/annamartynova/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar, /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.4/docker-java-transport-httpclient5-3.3.4.jar, /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-transport/3.3.4/docker-java-transport-3.3.4.jar, /Users/annamartynova/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar, /Users/annamartynova/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar, /Users/annamartynova/.m2/repository/org/apache/commons/commons-lang3/3.13.0/commons-lang3-3.13.0.jar, /Users/annamartynova/.m2/repository/org/apache/commons/commons-compress/1.24.0/commons-compress-1.24.0.jar, /Users/annamartynova/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar, /Users/annamartynova/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar, /Users/annamartynova/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar, /Users/annamartynova/.m2/repository/io/rest-assured/rest-assured/5.3.0/rest-assured-5.3.0.jar, /Users/annamartynova/.m2/repository/org/apache/groovy/groovy/4.0.6/groovy-4.0.6.jar, /Users/annamartynova/.m2/repository/org/apache/groovy/groovy-xml/4.0.6/groovy-xml-4.0.6.jar, /Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar, /Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar, /Users/annamartynova/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar, /Users/annamartynova/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar, /Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar, /Users/annamartynova/.m2/repository/org/hamcrest/hamcrest/2.1/hamcrest-2.1.jar, /Users/annamartynova/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar, /Users/annamartynova/.m2/repository/io/rest-assured/xml-path/5.3.0/xml-path-5.3.0.jar, /Users/annamartynova/.m2/repository/io/rest-assured/json-path/5.3.0/json-path-5.3.0.jar, /Users/annamartynova/.m2/repository/org/apache/groovy/groovy-json/4.0.6/groovy-json-4.0.6.jar, /Users/annamartynova/.m2/repository/io/rest-assured/rest-assured-common/5.3.0/rest-assured-common-5.3.0.jar, /Users/annamartynova/.m2/repository/io/qameta/allure/allure-junit4/2.21.0/allure-junit4-2.21.0.jar, /Users/annamartynova/.m2/repository/io/qameta/allure/allure-java-commons/2.21.0/allure-java-commons-2.21.0.jar, /Users/annamartynova/.m2/repository/io/qameta/allure/allure-model/2.21.0/allure-model-2.21.0.jar, /Users/annamartynova/.m2/repository/io/qameta/allure/allure-rest-assured/2.21.0/allure-rest-assured-2.21.0.jar, /Users/annamartynova/.m2/repository/io/qameta/allure/allure-attachments/2.21.0/allure-attachments-2.21.0.jar, /Users/annamartynova/.m2/repository/org/freemarker/freemarker/2.3.31/freemarker-2.3.31.jar]
+[DEBUG]   (f) useIncrementalCompilation = true
+[DEBUG]   (f) useModulePath = true
+[DEBUG]   (f) verbose = false
+[DEBUG] -- end configuration --
+[DEBUG] Using compiler 'javac'.
+[DEBUG] Adding /Users/annamartynova/IdeaProjects/Diplom_3/target/generated-test-sources/test-annotations to test-compile source roots:
+  /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java
+[DEBUG] New test-compile source roots:
+  /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java
+  /Users/annamartynova/IdeaProjects/Diplom_3/target/generated-test-sources/test-annotations
+[DEBUG] CompilerReuseStrategy: reuseCreated
+[DEBUG] useIncrementalCompilation enabled
+[INFO] 	New dependency detected: /Users/annamartynova/IdeaProjects/Diplom_3/target/classes/ru/stellarburgers/models/User.class
+[INFO] 	Stale source detected: /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/pages/RegisterPage.java
+[INFO] 	Stale source detected: /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/tests/RegistrationTests.java
+[INFO] 	Stale source detected: /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/pages/ForgotPasswordPage.java
+[INFO] 	Stale source detected: /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/pages/LoginPage.java
+[INFO] 	Stale source detected: /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/tests/ConstructorTests.java
+[INFO] 	Stale source detected: /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/tests/LoginTests.java
+[INFO] 	Stale source detected: /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/base/BaseTest.java
+[INFO] 	Stale source detected: /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/clients/UserClient.java
+[INFO] 	Stale source detected: /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/pages/BasePage.java
+[INFO] 	Stale source detected: /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/pages/MainPage.java
+[INFO] 	Input tree files (+): /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/base/BaseTest.java
+[INFO] 	Input tree files (+): /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/clients/UserClient.java
+[INFO] 	Input tree files (+): /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/pages/BasePage.java
+[INFO] 	Input tree files (+): /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/pages/ForgotPasswordPage.java
+[INFO] 	Input tree files (+): /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/pages/LoginPage.java
+[INFO] 	Input tree files (+): /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/pages/MainPage.java
+[INFO] 	Input tree files (+): /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/pages/RegisterPage.java
+[INFO] 	Input tree files (+): /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/tests/ConstructorTests.java
+[INFO] 	Input tree files (+): /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/tests/LoginTests.java
+[INFO] 	Input tree files (+): /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java/ru/tests/RegistrationTests.java
+[INFO] Recompiling the module because of changed dependency.
+[DEBUG] Classpath:
+[DEBUG]  /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes
+[DEBUG]  /Users/annamartynova/IdeaProjects/Diplom_3/target/classes
+[DEBUG]  /Users/annamartynova/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/slf4j/slf4j-simple/2.0.9/slf4j-simple-2.0.9.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-java/3.141.59/selenium-java-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-api/3.141.59/selenium-api-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/3.141.59/selenium-chrome-driver-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/3.141.59/selenium-edge-driver-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/3.141.59/selenium-firefox-driver-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/3.141.59/selenium-ie-driver-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-opera-driver/3.141.59/selenium-opera-driver-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/3.141.59/selenium-remote-driver-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/3.141.59/selenium-safari-driver-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-support/3.141.59/selenium-support-3.141.59.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/net/bytebuddy/byte-buddy/1.8.15/byte-buddy-1.8.15.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/google/guava/guava/25.0-jre/guava-25.0-jre.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/google/code/findbugs/jsr305/1.3.9/jsr305-1.3.9.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/checkerframework/checker-compat-qual/2.0.0/checker-compat-qual-2.0.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/squareup/okhttp3/okhttp/3.11.0/okhttp-3.11.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/squareup/okio/okio/1.14.0/okio-1.14.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/io/github/bonigarcia/webdrivermanager/5.6.2/webdrivermanager-5.6.2.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java/3.3.4/docker-java-3.3.4.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-core/3.3.4/docker-java-core-3.3.4.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-api/3.3.4/docker-java-api-3.3.4.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/commons-io/commons-io/2.13.0/commons-io-2.13.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.4/docker-java-transport-httpclient5-3.3.4.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-transport/3.3.4/docker-java-transport-3.3.4.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/apache/commons/commons-lang3/3.13.0/commons-lang3-3.13.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/apache/commons/commons-compress/1.24.0/commons-compress-1.24.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/io/rest-assured/rest-assured/5.3.0/rest-assured-5.3.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/apache/groovy/groovy/4.0.6/groovy-4.0.6.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/apache/groovy/groovy-xml/4.0.6/groovy-xml-4.0.6.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/hamcrest/hamcrest/2.1/hamcrest-2.1.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/io/rest-assured/xml-path/5.3.0/xml-path-5.3.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/io/rest-assured/json-path/5.3.0/json-path-5.3.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/apache/groovy/groovy-json/4.0.6/groovy-json-4.0.6.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/io/rest-assured/rest-assured-common/5.3.0/rest-assured-common-5.3.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-junit4/2.21.0/allure-junit4-2.21.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-java-commons/2.21.0/allure-java-commons-2.21.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-model/2.21.0/allure-model-2.21.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-rest-assured/2.21.0/allure-rest-assured-2.21.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-attachments/2.21.0/allure-attachments-2.21.0.jar
+[DEBUG]  /Users/annamartynova/.m2/repository/org/freemarker/freemarker/2.3.31/freemarker-2.3.31.jar
+[DEBUG] Source roots:
+[DEBUG]  /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java
+[DEBUG]  /Users/annamartynova/IdeaProjects/Diplom_3/target/generated-test-sources/test-annotations
+[DEBUG] Command line options:
+[DEBUG] -d /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes -classpath /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes:/Users/annamartynova/IdeaProjects/Diplom_3/target/classes:/Users/annamartynova/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/annamartynova/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:/Users/annamartynova/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/Users/annamartynova/.m2/repository/org/slf4j/slf4j-simple/2.0.9/slf4j-simple-2.0.9.jar:/Users/annamartynova/.m2/repository/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-java/3.141.59/selenium-java-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-api/3.141.59/selenium-api-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/3.141.59/selenium-chrome-driver-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/3.141.59/selenium-edge-driver-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/3.141.59/selenium-firefox-driver-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/3.141.59/selenium-ie-driver-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-opera-driver/3.141.59/selenium-opera-driver-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/3.141.59/selenium-remote-driver-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/3.141.59/selenium-safari-driver-3.141.59.jar:/Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-support/3.141.59/selenium-support-3.141.59.jar:/Users/annamartynova/.m2/repository/net/bytebuddy/byte-buddy/1.8.15/byte-buddy-1.8.15.jar:/Users/annamartynova/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/Users/annamartynova/.m2/repository/com/google/guava/guava/25.0-jre/guava-25.0-jre.jar:/Users/annamartynova/.m2/repository/com/google/code/findbugs/jsr305/1.3.9/jsr305-1.3.9.jar:/Users/annamartynova/.m2/repository/org/checkerframework/checker-compat-qual/2.0.0/checker-compat-qual-2.0.0.jar:/Users/annamartynova/.m2/repository/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.jar:/Users/annamartynova/.m2/repository/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar:/Users/annamartynova/.m2/repository/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar:/Users/annamartynova/.m2/repository/com/squareup/okhttp3/okhttp/3.11.0/okhttp-3.11.0.jar:/Users/annamartynova/.m2/repository/com/squareup/okio/okio/1.14.0/okio-1.14.0.jar:/Users/annamartynova/.m2/repository/io/github/bonigarcia/webdrivermanager/5.6.2/webdrivermanager-5.6.2.jar:/Users/annamartynova/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/annamartynova/.m2/repository/com/github/docker-java/docker-java/3.3.4/docker-java-3.3.4.jar:/Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-core/3.3.4/docker-java-core-3.3.4.jar:/Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-api/3.3.4/docker-java-api-3.3.4.jar:/Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/Users/annamartynova/.m2/repository/commons-io/commons-io/2.13.0/commons-io-2.13.0.jar:/Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/Users/annamartynova/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar:/Users/annamartynova/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar:/Users/annamartynova/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar:/Users/annamartynova/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.4/docker-java-transport-httpclient5-3.3.4.jar:/Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-transport/3.3.4/docker-java-transport-3.3.4.jar:/Users/annamartynova/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/annamartynova/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/annamartynova/.m2/repository/org/apache/commons/commons-lang3/3.13.0/commons-lang3-3.13.0.jar:/Users/annamartynova/.m2/repository/org/apache/commons/commons-compress/1.24.0/commons-compress-1.24.0.jar:/Users/annamartynova/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/annamartynova/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/annamartynova/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/annamartynova/.m2/repository/io/rest-assured/rest-assured/5.3.0/rest-assured-5.3.0.jar:/Users/annamartynova/.m2/repository/org/apache/groovy/groovy/4.0.6/groovy-4.0.6.jar:/Users/annamartynova/.m2/repository/org/apache/groovy/groovy-xml/4.0.6/groovy-xml-4.0.6.jar:/Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/annamartynova/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/annamartynova/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/annamartynova/.m2/repository/org/hamcrest/hamcrest/2.1/hamcrest-2.1.jar:/Users/annamartynova/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/annamartynova/.m2/repository/io/rest-assured/xml-path/5.3.0/xml-path-5.3.0.jar:/Users/annamartynova/.m2/repository/io/rest-assured/json-path/5.3.0/json-path-5.3.0.jar:/Users/annamartynova/.m2/repository/org/apache/groovy/groovy-json/4.0.6/groovy-json-4.0.6.jar:/Users/annamartynova/.m2/repository/io/rest-assured/rest-assured-common/5.3.0/rest-assured-common-5.3.0.jar:/Users/annamartynova/.m2/repository/io/qameta/allure/allure-junit4/2.21.0/allure-junit4-2.21.0.jar:/Users/annamartynova/.m2/repository/io/qameta/allure/allure-java-commons/2.21.0/allure-java-commons-2.21.0.jar:/Users/annamartynova/.m2/repository/io/qameta/allure/allure-model/2.21.0/allure-model-2.21.0.jar:/Users/annamartynova/.m2/repository/io/qameta/allure/allure-rest-assured/2.21.0/allure-rest-assured-2.21.0.jar:/Users/annamartynova/.m2/repository/io/qameta/allure/allure-attachments/2.21.0/allure-attachments-2.21.0.jar:/Users/annamartynova/.m2/repository/org/freemarker/freemarker/2.3.31/freemarker-2.3.31.jar: -sourcepath /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java:/Users/annamartynova/IdeaProjects/Diplom_3/target/generated-test-sources/test-annotations: -s /Users/annamartynova/IdeaProjects/Diplom_3/target/generated-test-sources/test-annotations -g -target 11 -source 11 -encoding UTF-8 -XDuseUnsharedTable=true
+[DEBUG] incrementalBuildHelper#beforeRebuildExecution
+[INFO] Compiling 10 source files with javac [debug target 11] to target/test-classes
+[DEBUG] incrementalBuildHelper#afterRebuildExecution
+[WARNING] location of system modules is not set in conjunction with -source 11
+  not setting the location of system modules may lead to class files that cannot run on JDK 11
+    --release 11 is recommended instead of -source 11 -target 11 because it sets the location of system modules automatically
+[INFO] 
+[INFO] --- surefire:3.0.0-M9:test (default-test) @ Diplom_3 ---
+[DEBUG] Using mirror maven-default-http-blocker (http://0.0.0.0/) for jboss-public-repository-group (http://repository.jboss.org/nexus/content/groups/public).
+[DEBUG] Dependency collection stats {ConflictMarker.analyzeTime=97833, ConflictMarker.markTime=29125, ConflictMarker.nodeCount=77, ConflictIdSorter.graphTime=18916, ConflictIdSorter.topsortTime=18584, ConflictIdSorter.conflictIdCount=40, ConflictIdSorter.conflictIdCycleCount=0, ConflictResolver.totalTime=454416, ConflictResolver.conflictItemCount=76, DfDependencyCollector.collectTime=49365959, DfDependencyCollector.transformTime=632791}
+[DEBUG] org.apache.maven.plugins:maven-surefire-plugin:jar:3.0.0-M9
+[DEBUG]    org.aspectj:aspectjweaver:jar:1.9.19:runtime
+[DEBUG]    org.apache.maven.surefire:maven-surefire-common:jar:3.0.0-M9:compile
+[DEBUG]       org.apache.maven.surefire:surefire-api:jar:3.0.0-M9:compile
+[DEBUG]          org.apache.maven.surefire:surefire-logger-api:jar:3.0.0-M9:compile
+[DEBUG]       org.apache.maven.surefire:surefire-extensions-api:jar:3.0.0-M9:compile
+[DEBUG]       org.apache.maven.surefire:surefire-booter:jar:3.0.0-M9:compile
+[DEBUG]          org.apache.maven.surefire:surefire-extensions-spi:jar:3.0.0-M9:compile
+[DEBUG]       org.apache.maven.shared:maven-common-artifact-filters:jar:3.1.1:compile (version managed from default) (exclusions managed from default)
+[DEBUG]          org.apache.maven:maven-artifact:jar:3.2.5:provided (scope managed from default) (version managed from default)
+[DEBUG]             org.codehaus.plexus:plexus-utils:jar:3.3.0:provided (version managed from default)
+[DEBUG]          org.apache.maven:maven-core:jar:3.2.5:provided (scope managed from default) (version managed from default)
+[DEBUG]             org.apache.maven:maven-settings:jar:3.2.5:provided (version managed from default)
+[DEBUG]             org.apache.maven:maven-settings-builder:jar:3.2.5:provided
+[DEBUG]             org.apache.maven:maven-repository-metadata:jar:3.2.5:provided
+[DEBUG]             org.apache.maven:maven-model-builder:jar:3.2.5:provided
+[DEBUG]             org.apache.maven:maven-aether-provider:jar:3.2.5:provided
+[DEBUG]                org.eclipse.aether:aether-spi:jar:1.0.0.v20140518:provided
+[DEBUG]             org.eclipse.aether:aether-impl:jar:1.0.0.v20140518:provided
+[DEBUG]             org.eclipse.aether:aether-api:jar:1.0.0.v20140518:provided
+[DEBUG]             org.eclipse.aether:aether-util:jar:1.0.0.v20140518:provided
+[DEBUG]             org.eclipse.sisu:org.eclipse.sisu.plexus:jar:0.3.5:provided (version managed from default)
+[DEBUG]                javax.annotation:javax.annotation-api:jar:1.2:provided
+[DEBUG]                javax.enterprise:cdi-api:jar:1.2:provided
+[DEBUG]                org.eclipse.sisu:org.eclipse.sisu.inject:jar:0.3.5:provided (version managed from default)
+[DEBUG]             org.sonatype.sisu:sisu-guice:jar:no_aop:3.2.3:provided
+[DEBUG]                javax.inject:javax.inject:jar:1:provided
+[DEBUG]                aopalliance:aopalliance:jar:1.0:provided
+[DEBUG]                com.google.guava:guava:jar:16.0.1:provided
+[DEBUG]             org.codehaus.plexus:plexus-interpolation:jar:1.21:provided
+[DEBUG]             org.codehaus.plexus:plexus-classworlds:jar:2.5.2:provided
+[DEBUG]             org.codehaus.plexus:plexus-component-annotations:jar:2.1.1:provided (version managed from default)
+[DEBUG]             org.sonatype.plexus:plexus-sec-dispatcher:jar:1.3:provided
+[DEBUG]                org.sonatype.plexus:plexus-cipher:jar:1.4:provided
+[DEBUG]          org.apache.maven:maven-plugin-api:jar:3.2.5:provided (scope managed from default) (version managed from default)
+[DEBUG]          commons-io:commons-io:jar:2.11.0:compile (version managed from default)
+[DEBUG]       org.codehaus.plexus:plexus-java:jar:1.1.2:compile (version managed from default)
+[DEBUG]          org.ow2.asm:asm:jar:9.4:compile
+[DEBUG]          com.thoughtworks.qdox:qdox:jar:2.0.3:compile
+[DEBUG]       org.apache.maven.surefire:surefire-shared-utils:jar:3.0.0-M9:compile
+[DEBUG] Created new class realm plugin>org.apache.maven.plugins:maven-surefire-plugin:3.0.0-M9
+[DEBUG] Importing foreign packages into class realm plugin>org.apache.maven.plugins:maven-surefire-plugin:3.0.0-M9
+[DEBUG]   Imported:  < maven.api
+[DEBUG] Populating class realm plugin>org.apache.maven.plugins:maven-surefire-plugin:3.0.0-M9
+[DEBUG]   Included: org.apache.maven.plugins:maven-surefire-plugin:jar:3.0.0-M9
+[DEBUG]   Included: org.aspectj:aspectjweaver:jar:1.9.19
+[DEBUG]   Included: org.apache.maven.surefire:maven-surefire-common:jar:3.0.0-M9
+[DEBUG]   Included: org.apache.maven.surefire:surefire-api:jar:3.0.0-M9
+[DEBUG]   Included: org.apache.maven.surefire:surefire-logger-api:jar:3.0.0-M9
+[DEBUG]   Included: org.apache.maven.surefire:surefire-extensions-api:jar:3.0.0-M9
+[DEBUG]   Included: org.apache.maven.surefire:surefire-booter:jar:3.0.0-M9
+[DEBUG]   Included: org.apache.maven.surefire:surefire-extensions-spi:jar:3.0.0-M9
+[DEBUG]   Included: org.apache.maven.shared:maven-common-artifact-filters:jar:3.1.1
+[DEBUG]   Included: commons-io:commons-io:jar:2.11.0
+[DEBUG]   Included: org.codehaus.plexus:plexus-java:jar:1.1.2
+[DEBUG]   Included: org.ow2.asm:asm:jar:9.4
+[DEBUG]   Included: com.thoughtworks.qdox:qdox:jar:2.0.3
+[DEBUG]   Included: org.apache.maven.surefire:surefire-shared-utils:jar:3.0.0-M9
+[DEBUG] Loading mojo org.apache.maven.plugins:maven-surefire-plugin:3.0.0-M9:test from plugin realm ClassRealm[plugin>org.apache.maven.plugins:maven-surefire-plugin:3.0.0-M9, parent: jdk.internal.loader.ClassLoaders$AppClassLoader@5bc2b487]
+[DEBUG] Configuring mojo execution 'org.apache.maven.plugins:maven-surefire-plugin:3.0.0-M9:test:default-test' with basic configurator -->
+[DEBUG]   (s) additionalClasspathElements = []
+[DEBUG]   (s) argLine = -javaagent:"/Users/annamartynova/.m2/repository/org/aspectj/aspectjweaver/1.9.19/aspectjweaver-1.9.19.jar"
+                        -Dfile.encoding=UTF-8
+[DEBUG]   (s) basedir = /Users/annamartynova/IdeaProjects/Diplom_3
+[DEBUG]   (s) childDelegation = false
+[DEBUG]   (f) classesDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target/classes
+[DEBUG]   (s) classpathDependencyExcludes = []
+[DEBUG]   (s) dependenciesToScan = []
+[DEBUG]   (s) disableXmlReport = false
+[DEBUG]   (s) enableAssertions = true
+[DEBUG]   (s) excludeJUnit5Engines = []
+[DEBUG]   (f) excludedEnvironmentVariables = []
+[DEBUG]   (s) excludes = []
+[DEBUG]   (s) failIfNoSpecifiedTests = true
+[DEBUG]   (s) failIfNoTests = false
+[DEBUG]   (s) failOnFlakeCount = 0
+[DEBUG]   (f) forkCount = 1
+[DEBUG]   (s) forkedProcessExitTimeoutInSeconds = 30
+[DEBUG]   (s) includeJUnit5Engines = []
+[DEBUG]   (s) includes = [**/*Test.java, **/*Tests.java]
+[DEBUG]   (s) junitArtifactName = junit:junit
+[DEBUG]   (s) localRepository =       id: local
+      url: file:///Users/annamartynova/.m2/repository/
+   layout: default
+snapshots: [enabled => true, update => always]
+ releases: [enabled => true, update => always]
+   blocked: false
+
+[DEBUG]   (f) parallelMavenExecution = false
+[DEBUG]   (s) parallelOptimized = true
+[DEBUG]   (s) perCoreThreadCount = true
+[DEBUG]   (s) pluginArtifactMap = {org.apache.maven.plugins:maven-surefire-plugin=org.apache.maven.plugins:maven-surefire-plugin:maven-plugin:3.0.0-M9:, org.aspectj:aspectjweaver=org.aspectj:aspectjweaver:jar:1.9.19:runtime, org.apache.maven.surefire:maven-surefire-common=org.apache.maven.surefire:maven-surefire-common:jar:3.0.0-M9:compile, org.apache.maven.surefire:surefire-api=org.apache.maven.surefire:surefire-api:jar:3.0.0-M9:compile, org.apache.maven.surefire:surefire-logger-api=org.apache.maven.surefire:surefire-logger-api:jar:3.0.0-M9:compile, org.apache.maven.surefire:surefire-extensions-api=org.apache.maven.surefire:surefire-extensions-api:jar:3.0.0-M9:compile, org.apache.maven.surefire:surefire-booter=org.apache.maven.surefire:surefire-booter:jar:3.0.0-M9:compile, org.apache.maven.surefire:surefire-extensions-spi=org.apache.maven.surefire:surefire-extensions-spi:jar:3.0.0-M9:compile, org.apache.maven.shared:maven-common-artifact-filters=org.apache.maven.shared:maven-common-artifact-filters:jar:3.1.1:compile, commons-io:commons-io=commons-io:commons-io:jar:2.11.0:compile, org.codehaus.plexus:plexus-java=org.codehaus.plexus:plexus-java:jar:1.1.2:compile, org.ow2.asm:asm=org.ow2.asm:asm:jar:9.4:compile, com.thoughtworks.qdox:qdox=com.thoughtworks.qdox:qdox:jar:2.0.3:compile, org.apache.maven.surefire:surefire-shared-utils=org.apache.maven.surefire:surefire-shared-utils:jar:3.0.0-M9:compile}
+[DEBUG]   (f) pluginDescriptor = Component Descriptor: role: 'org.apache.maven.plugin.Mojo', implementation: 'org.apache.maven.plugin.surefire.HelpMojo', role hint: 'org.apache.maven.plugins:maven-surefire-plugin:3.0.0-M9:help'
+role: 'org.apache.maven.plugin.Mojo', implementation: 'org.apache.maven.plugin.surefire.SurefirePlugin', role hint: 'org.apache.maven.plugins:maven-surefire-plugin:3.0.0-M9:test'
+---
+[DEBUG]   (s) printSummary = true
+[DEBUG]   (s) project = MavenProject: org.example:Diplom_3:1.0-SNAPSHOT @ /Users/annamartynova/IdeaProjects/Diplom_3/pom.xml
+[DEBUG]   (s) projectArtifactMap = {junit:junit=junit:junit:jar:4.13.2:test, org.hamcrest:hamcrest-core=org.hamcrest:hamcrest-core:jar:1.3:test, org.projectlombok:lombok=org.projectlombok:lombok:jar:1.18.30:provided, org.slf4j:slf4j-simple=org.slf4j:slf4j-simple:jar:2.0.9:test, org.slf4j:slf4j-api=org.slf4j:slf4j-api:jar:2.0.9:test, org.seleniumhq.selenium:selenium-java=org.seleniumhq.selenium:selenium-java:jar:3.141.59:compile, org.seleniumhq.selenium:selenium-api=org.seleniumhq.selenium:selenium-api:jar:3.141.59:compile, org.seleniumhq.selenium:selenium-chrome-driver=org.seleniumhq.selenium:selenium-chrome-driver:jar:3.141.59:compile, org.seleniumhq.selenium:selenium-edge-driver=org.seleniumhq.selenium:selenium-edge-driver:jar:3.141.59:compile, org.seleniumhq.selenium:selenium-firefox-driver=org.seleniumhq.selenium:selenium-firefox-driver:jar:3.141.59:compile, org.seleniumhq.selenium:selenium-ie-driver=org.seleniumhq.selenium:selenium-ie-driver:jar:3.141.59:compile, org.seleniumhq.selenium:selenium-opera-driver=org.seleniumhq.selenium:selenium-opera-driver:jar:3.141.59:compile, org.seleniumhq.selenium:selenium-remote-driver=org.seleniumhq.selenium:selenium-remote-driver:jar:3.141.59:compile, org.seleniumhq.selenium:selenium-safari-driver=org.seleniumhq.selenium:selenium-safari-driver:jar:3.141.59:compile, org.seleniumhq.selenium:selenium-support=org.seleniumhq.selenium:selenium-support:jar:3.141.59:compile, net.bytebuddy:byte-buddy=net.bytebuddy:byte-buddy:jar:1.8.15:compile, org.apache.commons:commons-exec=org.apache.commons:commons-exec:jar:1.3:compile, com.google.guava:guava=com.google.guava:guava:jar:25.0-jre:compile, com.google.code.findbugs:jsr305=com.google.code.findbugs:jsr305:jar:1.3.9:compile, org.checkerframework:checker-compat-qual=org.checkerframework:checker-compat-qual:jar:2.0.0:compile, com.google.errorprone:error_prone_annotations=com.google.errorprone:error_prone_annotations:jar:2.1.3:compile, com.google.j2objc:j2objc-annotations=com.google.j2objc:j2objc-annotations:jar:1.1:compile, org.codehaus.mojo:animal-sniffer-annotations=org.codehaus.mojo:animal-sniffer-annotations:jar:1.14:compile, com.squareup.okhttp3:okhttp=com.squareup.okhttp3:okhttp:jar:3.11.0:compile, com.squareup.okio:okio=com.squareup.okio:okio:jar:1.14.0:compile, io.github.bonigarcia:webdrivermanager=io.github.bonigarcia:webdrivermanager:jar:5.6.2:test, com.google.code.gson:gson=com.google.code.gson:gson:jar:2.10.1:test, com.github.docker-java:docker-java=com.github.docker-java:docker-java:jar:3.3.4:test, com.github.docker-java:docker-java-core=com.github.docker-java:docker-java-core:jar:3.3.4:test, com.github.docker-java:docker-java-api=com.github.docker-java:docker-java-api:jar:3.3.4:test, com.fasterxml.jackson.core:jackson-annotations=com.fasterxml.jackson.core:jackson-annotations:jar:2.10.3:test, commons-io:commons-io=commons-io:commons-io:jar:2.13.0:test, com.fasterxml.jackson.core:jackson-databind=com.fasterxml.jackson.core:jackson-databind:jar:2.10.3:test, com.fasterxml.jackson.core:jackson-core=com.fasterxml.jackson.core:jackson-core:jar:2.10.3:test, org.bouncycastle:bcpkix-jdk18on=org.bouncycastle:bcpkix-jdk18on:jar:1.76:test, org.bouncycastle:bcprov-jdk18on=org.bouncycastle:bcprov-jdk18on:jar:1.76:test, org.bouncycastle:bcutil-jdk18on=org.bouncycastle:bcutil-jdk18on:jar:1.76:test, org.slf4j:jcl-over-slf4j=org.slf4j:jcl-over-slf4j:jar:1.7.30:test, com.github.docker-java:docker-java-transport-httpclient5=com.github.docker-java:docker-java-transport-httpclient5:jar:3.3.4:test, com.github.docker-java:docker-java-transport=com.github.docker-java:docker-java-transport:jar:3.3.4:test, net.java.dev.jna:jna=net.java.dev.jna:jna:jar:5.13.0:test, org.brotli:dec=org.brotli:dec:jar:0.1.2:test, org.apache.commons:commons-lang3=org.apache.commons:commons-lang3:jar:3.13.0:test, org.apache.commons:commons-compress=org.apache.commons:commons-compress:jar:1.24.0:test, org.apache.httpcomponents.client5:httpclient5=org.apache.httpcomponents.client5:httpclient5:jar:5.2.1:test, org.apache.httpcomponents.core5:httpcore5=org.apache.httpcomponents.core5:httpcore5:jar:5.2:test, org.apache.httpcomponents.core5:httpcore5-h2=org.apache.httpcomponents.core5:httpcore5-h2:jar:5.2:test, io.rest-assured:rest-assured=io.rest-assured:rest-assured:jar:5.3.0:test, org.apache.groovy:groovy=org.apache.groovy:groovy:jar:4.0.6:test, org.apache.groovy:groovy-xml=org.apache.groovy:groovy-xml:jar:4.0.6:test, org.apache.httpcomponents:httpclient=org.apache.httpcomponents:httpclient:jar:4.5.13:test, org.apache.httpcomponents:httpcore=org.apache.httpcomponents:httpcore:jar:4.4.13:test, commons-logging:commons-logging=commons-logging:commons-logging:jar:1.2:test, commons-codec:commons-codec=commons-codec:commons-codec:jar:1.11:test, org.apache.httpcomponents:httpmime=org.apache.httpcomponents:httpmime:jar:4.5.13:test, org.hamcrest:hamcrest=org.hamcrest:hamcrest:jar:2.1:test, org.ccil.cowan.tagsoup:tagsoup=org.ccil.cowan.tagsoup:tagsoup:jar:1.2.1:test, io.rest-assured:xml-path=io.rest-assured:xml-path:jar:5.3.0:test, io.rest-assured:json-path=io.rest-assured:json-path:jar:5.3.0:test, org.apache.groovy:groovy-json=org.apache.groovy:groovy-json:jar:4.0.6:test, io.rest-assured:rest-assured-common=io.rest-assured:rest-assured-common:jar:5.3.0:test, io.qameta.allure:allure-junit4=io.qameta.allure:allure-junit4:jar:2.21.0:test, io.qameta.allure:allure-java-commons=io.qameta.allure:allure-java-commons:jar:2.21.0:test, io.qameta.allure:allure-model=io.qameta.allure:allure-model:jar:2.21.0:test, io.qameta.allure:allure-rest-assured=io.qameta.allure:allure-rest-assured:jar:2.21.0:test, io.qameta.allure:allure-attachments=io.qameta.allure:allure-attachments:jar:2.21.0:test, org.freemarker:freemarker=org.freemarker:freemarker:jar:2.3.31:test}
+[DEBUG]   (s) projectBuildDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target
+[DEBUG]   (s) projectRemoteRepositories = [      id: central
+      url: https://repo.maven.apache.org/maven2
+   layout: default
+snapshots: [enabled => false, update => daily]
+ releases: [enabled => true, update => daily]
+   blocked: false
+]
+[DEBUG]   (s) redirectTestOutputToFile = false
+[DEBUG]   (s) remoteRepositories = [      id: qameta
+      url: https://dl.bintray.com/qameta/maven
+   layout: default
+snapshots: [enabled => false, update => daily]
+ releases: [enabled => true, update => daily]
+   blocked: false
+,       id: central
+      url: https://repo.maven.apache.org/maven2
+   layout: default
+snapshots: [enabled => false, update => daily]
+ releases: [enabled => true, update => daily]
+   blocked: false
+]
+[DEBUG]   (s) reportFormat = brief
+[DEBUG]   (s) reportsDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target/surefire-reports
+[DEBUG]   (f) rerunFailingTestsCount = 0
+[DEBUG]   (f) reuseForks = true
+[DEBUG]   (s) runOrder = filesystem
+[DEBUG]   (s) session = org.apache.maven.execution.MavenSession@79d9214d
+[DEBUG]   (f) shutdown = exit
+[DEBUG]   (s) skip = false
+[DEBUG]   (f) skipAfterFailureCount = 0
+[DEBUG]   (s) skipTests = false
+[DEBUG]   (s) suiteXmlFiles = []
+[DEBUG]   (s) systemPropertyVariables = {allure.results.directory=/Users/annamartynova/IdeaProjects/Diplom_3/target/allure-results}
+[DEBUG]   (s) tempDir = surefire
+[DEBUG]   (s) testClassesDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes
+[DEBUG]   (s) testFailureIgnore = false
+[DEBUG]   (s) testNGArtifactName = org.testng:testng
+[DEBUG]   (s) testSourceDirectory = /Users/annamartynova/IdeaProjects/Diplom_3/src/test/java
+[DEBUG]   (s) threadCountClasses = 0
+[DEBUG]   (s) threadCountMethods = 0
+[DEBUG]   (s) threadCountSuites = 0
+[DEBUG]   (s) trimStackTrace = false
+[DEBUG]   (s) useFile = true
+[DEBUG]   (s) useManifestOnlyJar = true
+[DEBUG]   (f) useModulePath = true
+[DEBUG]   (s) useSystemClassLoader = true
+[DEBUG]   (s) useUnlimitedThreads = false
+[DEBUG]   (s) workingDirectory = /Users/annamartynova/IdeaProjects/Diplom_3
+[DEBUG] -- end configuration --
+[DEBUG] Using JVM: /opt/homebrew/Cellar/openjdk/24.0.2/libexec/openjdk.jdk/Contents/Home/bin/java with Java version 24.0
+[DEBUG] Resolved included and excluded patterns: **/*Test.java, **/*Tests.java, !**/*$*
+[DEBUG] Surefire report directory: /Users/annamartynova/IdeaProjects/Diplom_3/target/surefire-reports
+[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider
+[DEBUG] Using the provider org.apache.maven.surefire.junit4.JUnit4Provider
+[DEBUG] Setting system property [basedir]=[/Users/annamartynova/IdeaProjects/Diplom_3]
+[DEBUG] Setting system property [allure.results.directory]=[/Users/annamartynova/IdeaProjects/Diplom_3/target/allure-results]
+[DEBUG] Setting system property [localRepository]=[/Users/annamartynova/.m2/repository]
+[DEBUG] Adding to surefire booter test classpath: /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-booter/3.0.0-M9/surefire-booter-3.0.0-M9.jar Scope: compile
+[DEBUG] Adding to surefire booter test classpath: /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-api/3.0.0-M9/surefire-api-3.0.0-M9.jar Scope: compile
+[DEBUG] Adding to surefire booter test classpath: /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-logger-api/3.0.0-M9/surefire-logger-api-3.0.0-M9.jar Scope: compile
+[DEBUG] Adding to surefire booter test classpath: /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-shared-utils/3.0.0-M9/surefire-shared-utils-3.0.0-M9.jar Scope: compile
+[DEBUG] Adding to surefire booter test classpath: /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-extensions-spi/3.0.0-M9/surefire-extensions-spi-3.0.0-M9.jar Scope: compile
+[DEBUG] Found implementation of fork node factory: org.apache.maven.plugin.surefire.extensions.LegacyForkNodeFactory
+[DEBUG] Adding to surefire test classpath: /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-junit4/3.0.0-M9/surefire-junit4-3.0.0-M9.jar Scope: null
+[DEBUG] Adding to surefire test classpath: /Users/annamartynova/.m2/repository/org/apache/maven/surefire/common-junit4/3.0.0-M9/common-junit4-3.0.0-M9.jar Scope: compile
+[DEBUG] Adding to surefire test classpath: /Users/annamartynova/.m2/repository/org/apache/maven/surefire/common-junit3/3.0.0-M9/common-junit3-3.0.0-M9.jar Scope: compile
+[DEBUG] Adding to surefire test classpath: /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-api/3.0.0-M9/surefire-api-3.0.0-M9.jar Scope: compile
+[DEBUG] Adding to surefire test classpath: /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-logger-api/3.0.0-M9/surefire-logger-api-3.0.0-M9.jar Scope: compile
+[DEBUG] Adding to surefire test classpath: /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-shared-utils/3.0.0-M9/surefire-shared-utils-3.0.0-M9.jar Scope: compile
+[DEBUG] Adding to surefire test classpath: /Users/annamartynova/.m2/repository/org/apache/maven/surefire/common-java5/3.0.0-M9/common-java5-3.0.0-M9.jar Scope: compile
+[DEBUG] test classpath:  /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes  /Users/annamartynova/IdeaProjects/Diplom_3/target/classes  /Users/annamartynova/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar  /Users/annamartynova/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar  /Users/annamartynova/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar  /Users/annamartynova/.m2/repository/org/slf4j/slf4j-simple/2.0.9/slf4j-simple-2.0.9.jar  /Users/annamartynova/.m2/repository/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-java/3.141.59/selenium-java-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-api/3.141.59/selenium-api-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/3.141.59/selenium-chrome-driver-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/3.141.59/selenium-edge-driver-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/3.141.59/selenium-firefox-driver-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/3.141.59/selenium-ie-driver-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-opera-driver/3.141.59/selenium-opera-driver-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/3.141.59/selenium-remote-driver-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/3.141.59/selenium-safari-driver-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-support/3.141.59/selenium-support-3.141.59.jar  /Users/annamartynova/.m2/repository/net/bytebuddy/byte-buddy/1.8.15/byte-buddy-1.8.15.jar  /Users/annamartynova/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar  /Users/annamartynova/.m2/repository/com/google/guava/guava/25.0-jre/guava-25.0-jre.jar  /Users/annamartynova/.m2/repository/com/google/code/findbugs/jsr305/1.3.9/jsr305-1.3.9.jar  /Users/annamartynova/.m2/repository/org/checkerframework/checker-compat-qual/2.0.0/checker-compat-qual-2.0.0.jar  /Users/annamartynova/.m2/repository/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.jar  /Users/annamartynova/.m2/repository/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar  /Users/annamartynova/.m2/repository/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar  /Users/annamartynova/.m2/repository/com/squareup/okhttp3/okhttp/3.11.0/okhttp-3.11.0.jar  /Users/annamartynova/.m2/repository/com/squareup/okio/okio/1.14.0/okio-1.14.0.jar  /Users/annamartynova/.m2/repository/io/github/bonigarcia/webdrivermanager/5.6.2/webdrivermanager-5.6.2.jar  /Users/annamartynova/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java/3.3.4/docker-java-3.3.4.jar  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-core/3.3.4/docker-java-core-3.3.4.jar  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-api/3.3.4/docker-java-api-3.3.4.jar  /Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar  /Users/annamartynova/.m2/repository/commons-io/commons-io/2.13.0/commons-io-2.13.0.jar  /Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar  /Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar  /Users/annamartynova/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar  /Users/annamartynova/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar  /Users/annamartynova/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar  /Users/annamartynova/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.4/docker-java-transport-httpclient5-3.3.4.jar  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-transport/3.3.4/docker-java-transport-3.3.4.jar  /Users/annamartynova/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar  /Users/annamartynova/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar  /Users/annamartynova/.m2/repository/org/apache/commons/commons-lang3/3.13.0/commons-lang3-3.13.0.jar  /Users/annamartynova/.m2/repository/org/apache/commons/commons-compress/1.24.0/commons-compress-1.24.0.jar  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar  /Users/annamartynova/.m2/repository/io/rest-assured/rest-assured/5.3.0/rest-assured-5.3.0.jar  /Users/annamartynova/.m2/repository/org/apache/groovy/groovy/4.0.6/groovy-4.0.6.jar  /Users/annamartynova/.m2/repository/org/apache/groovy/groovy-xml/4.0.6/groovy-xml-4.0.6.jar  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar  /Users/annamartynova/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar  /Users/annamartynova/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar  /Users/annamartynova/.m2/repository/org/hamcrest/hamcrest/2.1/hamcrest-2.1.jar  /Users/annamartynova/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar  /Users/annamartynova/.m2/repository/io/rest-assured/xml-path/5.3.0/xml-path-5.3.0.jar  /Users/annamartynova/.m2/repository/io/rest-assured/json-path/5.3.0/json-path-5.3.0.jar  /Users/annamartynova/.m2/repository/org/apache/groovy/groovy-json/4.0.6/groovy-json-4.0.6.jar  /Users/annamartynova/.m2/repository/io/rest-assured/rest-assured-common/5.3.0/rest-assured-common-5.3.0.jar  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-junit4/2.21.0/allure-junit4-2.21.0.jar  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-java-commons/2.21.0/allure-java-commons-2.21.0.jar  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-model/2.21.0/allure-model-2.21.0.jar  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-rest-assured/2.21.0/allure-rest-assured-2.21.0.jar  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-attachments/2.21.0/allure-attachments-2.21.0.jar  /Users/annamartynova/.m2/repository/org/freemarker/freemarker/2.3.31/freemarker-2.3.31.jar
+[DEBUG] provider classpath:  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-junit4/3.0.0-M9/surefire-junit4-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-api/3.0.0-M9/surefire-api-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-logger-api/3.0.0-M9/surefire-logger-api-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-shared-utils/3.0.0-M9/surefire-shared-utils-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/common-java5/3.0.0-M9/common-java5-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/common-junit3/3.0.0-M9/common-junit3-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/common-junit4/3.0.0-M9/common-junit4-3.0.0-M9.jar
+[DEBUG] test(compact) classpath:  test-classes  classes  junit-4.13.2.jar  hamcrest-core-1.3.jar  lombok-1.18.30.jar  slf4j-simple-2.0.9.jar  slf4j-api-2.0.9.jar  selenium-java-3.141.59.jar  selenium-api-3.141.59.jar  selenium-chrome-driver-3.141.59.jar  selenium-edge-driver-3.141.59.jar  selenium-firefox-driver-3.141.59.jar  selenium-ie-driver-3.141.59.jar  selenium-opera-driver-3.141.59.jar  selenium-remote-driver-3.141.59.jar  selenium-safari-driver-3.141.59.jar  selenium-support-3.141.59.jar  byte-buddy-1.8.15.jar  commons-exec-1.3.jar  guava-25.0-jre.jar  jsr305-1.3.9.jar  checker-compat-qual-2.0.0.jar  error_prone_annotations-2.1.3.jar  j2objc-annotations-1.1.jar  animal-sniffer-annotations-1.14.jar  okhttp-3.11.0.jar  okio-1.14.0.jar  webdrivermanager-5.6.2.jar  gson-2.10.1.jar  docker-java-3.3.4.jar  docker-java-core-3.3.4.jar  docker-java-api-3.3.4.jar  jackson-annotations-2.10.3.jar  commons-io-2.13.0.jar  jackson-databind-2.10.3.jar  jackson-core-2.10.3.jar  bcpkix-jdk18on-1.76.jar  bcprov-jdk18on-1.76.jar  bcutil-jdk18on-1.76.jar  jcl-over-slf4j-1.7.30.jar  docker-java-transport-httpclient5-3.3.4.jar  docker-java-transport-3.3.4.jar  jna-5.13.0.jar  dec-0.1.2.jar  commons-lang3-3.13.0.jar  commons-compress-1.24.0.jar  httpclient5-5.2.1.jar  httpcore5-5.2.jar  httpcore5-h2-5.2.jar  rest-assured-5.3.0.jar  groovy-4.0.6.jar  groovy-xml-4.0.6.jar  httpclient-4.5.13.jar  httpcore-4.4.13.jar  commons-logging-1.2.jar  commons-codec-1.11.jar  httpmime-4.5.13.jar  hamcrest-2.1.jar  tagsoup-1.2.1.jar  xml-path-5.3.0.jar  json-path-5.3.0.jar  groovy-json-4.0.6.jar  rest-assured-common-5.3.0.jar  allure-junit4-2.21.0.jar  allure-java-commons-2.21.0.jar  allure-model-2.21.0.jar  allure-rest-assured-2.21.0.jar  allure-attachments-2.21.0.jar  freemarker-2.3.31.jar
+[DEBUG] provider(compact) classpath:  surefire-junit4-3.0.0-M9.jar  surefire-api-3.0.0-M9.jar  surefire-logger-api-3.0.0-M9.jar  surefire-shared-utils-3.0.0-M9.jar  common-java5-3.0.0-M9.jar  common-junit3-3.0.0-M9.jar  common-junit4-3.0.0-M9.jar
+[DEBUG] in-process classpath:  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-junit4/3.0.0-M9/surefire-junit4-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-api/3.0.0-M9/surefire-api-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-logger-api/3.0.0-M9/surefire-logger-api-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-shared-utils/3.0.0-M9/surefire-shared-utils-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/common-java5/3.0.0-M9/common-java5-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/common-junit3/3.0.0-M9/common-junit3-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/common-junit4/3.0.0-M9/common-junit4-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/maven-surefire-common/3.0.0-M9/maven-surefire-common-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-booter/3.0.0-M9/surefire-booter-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-extensions-api/3.0.0-M9/surefire-extensions-api-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-extensions-spi/3.0.0-M9/surefire-extensions-spi-3.0.0-M9.jar
+[DEBUG] in-process(compact) classpath:  surefire-junit4-3.0.0-M9.jar  surefire-api-3.0.0-M9.jar  surefire-logger-api-3.0.0-M9.jar  surefire-shared-utils-3.0.0-M9.jar  common-java5-3.0.0-M9.jar  common-junit3-3.0.0-M9.jar  common-junit4-3.0.0-M9.jar  maven-surefire-common-3.0.0-M9.jar  surefire-booter-3.0.0-M9.jar  surefire-extensions-api-3.0.0-M9.jar  surefire-extensions-spi-3.0.0-M9.jar
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[DEBUG] Determined Maven Process ID 17422
+[DEBUG] Fork Channel [1] connection string 'pipe://1' for the implementation class org.apache.maven.plugin.surefire.extensions.LegacyForkChannel
+[DEBUG] boot classpath:  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-booter/3.0.0-M9/surefire-booter-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-api/3.0.0-M9/surefire-api-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-logger-api/3.0.0-M9/surefire-logger-api-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-shared-utils/3.0.0-M9/surefire-shared-utils-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-extensions-spi/3.0.0-M9/surefire-extensions-spi-3.0.0-M9.jar  /Users/annamartynova/IdeaProjects/Diplom_3/target/test-classes  /Users/annamartynova/IdeaProjects/Diplom_3/target/classes  /Users/annamartynova/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar  /Users/annamartynova/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar  /Users/annamartynova/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar  /Users/annamartynova/.m2/repository/org/slf4j/slf4j-simple/2.0.9/slf4j-simple-2.0.9.jar  /Users/annamartynova/.m2/repository/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-java/3.141.59/selenium-java-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-api/3.141.59/selenium-api-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/3.141.59/selenium-chrome-driver-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/3.141.59/selenium-edge-driver-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/3.141.59/selenium-firefox-driver-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/3.141.59/selenium-ie-driver-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-opera-driver/3.141.59/selenium-opera-driver-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/3.141.59/selenium-remote-driver-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/3.141.59/selenium-safari-driver-3.141.59.jar  /Users/annamartynova/.m2/repository/org/seleniumhq/selenium/selenium-support/3.141.59/selenium-support-3.141.59.jar  /Users/annamartynova/.m2/repository/net/bytebuddy/byte-buddy/1.8.15/byte-buddy-1.8.15.jar  /Users/annamartynova/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar  /Users/annamartynova/.m2/repository/com/google/guava/guava/25.0-jre/guava-25.0-jre.jar  /Users/annamartynova/.m2/repository/com/google/code/findbugs/jsr305/1.3.9/jsr305-1.3.9.jar  /Users/annamartynova/.m2/repository/org/checkerframework/checker-compat-qual/2.0.0/checker-compat-qual-2.0.0.jar  /Users/annamartynova/.m2/repository/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.jar  /Users/annamartynova/.m2/repository/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar  /Users/annamartynova/.m2/repository/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar  /Users/annamartynova/.m2/repository/com/squareup/okhttp3/okhttp/3.11.0/okhttp-3.11.0.jar  /Users/annamartynova/.m2/repository/com/squareup/okio/okio/1.14.0/okio-1.14.0.jar  /Users/annamartynova/.m2/repository/io/github/bonigarcia/webdrivermanager/5.6.2/webdrivermanager-5.6.2.jar  /Users/annamartynova/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java/3.3.4/docker-java-3.3.4.jar  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-core/3.3.4/docker-java-core-3.3.4.jar  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-api/3.3.4/docker-java-api-3.3.4.jar  /Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar  /Users/annamartynova/.m2/repository/commons-io/commons-io/2.13.0/commons-io-2.13.0.jar  /Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar  /Users/annamartynova/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar  /Users/annamartynova/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar  /Users/annamartynova/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar  /Users/annamartynova/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar  /Users/annamartynova/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.4/docker-java-transport-httpclient5-3.3.4.jar  /Users/annamartynova/.m2/repository/com/github/docker-java/docker-java-transport/3.3.4/docker-java-transport-3.3.4.jar  /Users/annamartynova/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar  /Users/annamartynova/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar  /Users/annamartynova/.m2/repository/org/apache/commons/commons-lang3/3.13.0/commons-lang3-3.13.0.jar  /Users/annamartynova/.m2/repository/org/apache/commons/commons-compress/1.24.0/commons-compress-1.24.0.jar  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar  /Users/annamartynova/.m2/repository/io/rest-assured/rest-assured/5.3.0/rest-assured-5.3.0.jar  /Users/annamartynova/.m2/repository/org/apache/groovy/groovy/4.0.6/groovy-4.0.6.jar  /Users/annamartynova/.m2/repository/org/apache/groovy/groovy-xml/4.0.6/groovy-xml-4.0.6.jar  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar  /Users/annamartynova/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar  /Users/annamartynova/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar  /Users/annamartynova/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar  /Users/annamartynova/.m2/repository/org/hamcrest/hamcrest/2.1/hamcrest-2.1.jar  /Users/annamartynova/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar  /Users/annamartynova/.m2/repository/io/rest-assured/xml-path/5.3.0/xml-path-5.3.0.jar  /Users/annamartynova/.m2/repository/io/rest-assured/json-path/5.3.0/json-path-5.3.0.jar  /Users/annamartynova/.m2/repository/org/apache/groovy/groovy-json/4.0.6/groovy-json-4.0.6.jar  /Users/annamartynova/.m2/repository/io/rest-assured/rest-assured-common/5.3.0/rest-assured-common-5.3.0.jar  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-junit4/2.21.0/allure-junit4-2.21.0.jar  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-java-commons/2.21.0/allure-java-commons-2.21.0.jar  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-model/2.21.0/allure-model-2.21.0.jar  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-rest-assured/2.21.0/allure-rest-assured-2.21.0.jar  /Users/annamartynova/.m2/repository/io/qameta/allure/allure-attachments/2.21.0/allure-attachments-2.21.0.jar  /Users/annamartynova/.m2/repository/org/freemarker/freemarker/2.3.31/freemarker-2.3.31.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/surefire-junit4/3.0.0-M9/surefire-junit4-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/common-java5/3.0.0-M9/common-java5-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/common-junit3/3.0.0-M9/common-junit3-3.0.0-M9.jar  /Users/annamartynova/.m2/repository/org/apache/maven/surefire/common-junit4/3.0.0-M9/common-junit4-3.0.0-M9.jar
+[DEBUG] boot(compact) classpath:  surefire-booter-3.0.0-M9.jar  surefire-api-3.0.0-M9.jar  surefire-logger-api-3.0.0-M9.jar  surefire-shared-utils-3.0.0-M9.jar  surefire-extensions-spi-3.0.0-M9.jar  test-classes  classes  junit-4.13.2.jar  hamcrest-core-1.3.jar  lombok-1.18.30.jar  slf4j-simple-2.0.9.jar  slf4j-api-2.0.9.jar  selenium-java-3.141.59.jar  selenium-api-3.141.59.jar  selenium-chrome-driver-3.141.59.jar  selenium-edge-driver-3.141.59.jar  selenium-firefox-driver-3.141.59.jar  selenium-ie-driver-3.141.59.jar  selenium-opera-driver-3.141.59.jar  selenium-remote-driver-3.141.59.jar  selenium-safari-driver-3.141.59.jar  selenium-support-3.141.59.jar  byte-buddy-1.8.15.jar  commons-exec-1.3.jar  guava-25.0-jre.jar  jsr305-1.3.9.jar  checker-compat-qual-2.0.0.jar  error_prone_annotations-2.1.3.jar  j2objc-annotations-1.1.jar  animal-sniffer-annotations-1.14.jar  okhttp-3.11.0.jar  okio-1.14.0.jar  webdrivermanager-5.6.2.jar  gson-2.10.1.jar  docker-java-3.3.4.jar  docker-java-core-3.3.4.jar  docker-java-api-3.3.4.jar  jackson-annotations-2.10.3.jar  commons-io-2.13.0.jar  jackson-databind-2.10.3.jar  jackson-core-2.10.3.jar  bcpkix-jdk18on-1.76.jar  bcprov-jdk18on-1.76.jar  bcutil-jdk18on-1.76.jar  jcl-over-slf4j-1.7.30.jar  docker-java-transport-httpclient5-3.3.4.jar  docker-java-transport-3.3.4.jar  jna-5.13.0.jar  dec-0.1.2.jar  commons-lang3-3.13.0.jar  commons-compress-1.24.0.jar  httpclient5-5.2.1.jar  httpcore5-5.2.jar  httpcore5-h2-5.2.jar  rest-assured-5.3.0.jar  groovy-4.0.6.jar  groovy-xml-4.0.6.jar  httpclient-4.5.13.jar  httpcore-4.4.13.jar  commons-logging-1.2.jar  commons-codec-1.11.jar  httpmime-4.5.13.jar  hamcrest-2.1.jar  tagsoup-1.2.1.jar  xml-path-5.3.0.jar  json-path-5.3.0.jar  groovy-json-4.0.6.jar  rest-assured-common-5.3.0.jar  allure-junit4-2.21.0.jar  allure-java-commons-2.21.0.jar  allure-model-2.21.0.jar  allure-rest-assured-2.21.0.jar  allure-attachments-2.21.0.jar  freemarker-2.3.31.jar  surefire-junit4-3.0.0-M9.jar  common-java5-3.0.0-M9.jar  common-junit3-3.0.0-M9.jar  common-junit4-3.0.0-M9.jar
+[DEBUG] Forking command line: /bin/sh -c cd '/Users/annamartynova/IdeaProjects/Diplom_3' && '/opt/homebrew/Cellar/openjdk/24.0.2/libexec/openjdk.jdk/Contents/Home/bin/java' '-javaagent:/Users/annamartynova/.m2/repository/org/aspectj/aspectjweaver/1.9.19/aspectjweaver-1.9.19.jar' '-Dfile.encoding=UTF-8' '-jar' '/Users/annamartynova/IdeaProjects/Diplom_3/target/surefire/surefirebooter-20260227163359977_3.jar' '/Users/annamartynova/IdeaProjects/Diplom_3/target/surefire' '2026-02-27T16-33-59_899-jvmRun1' 'surefire-20260227163359977_1tmp' 'surefire_0-20260227163359977_2tmp'
+[DEBUG] Fork Channel [1] connected to the client.
+[INFO] Running ru.tests.ConstructorTests
+Запуск тестов в Google Chrome
+Запуск тестов в Google Chrome
+Запуск тестов в Google Chrome
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.235 s - in ru.tests.ConstructorTests
+[INFO] Running ru.tests.LoginTests
+Запуск тестов в Google Chrome
+Создан тестовый пользователь: test_1772199247440@mail.ru
+Пользователь удален. Статус: 202
+Запуск тестов в Google Chrome
+Создан тестовый пользователь: ru/stellarburgers_1772199261027@mail.ru
+Пользователь удален. Статус: 202
+Запуск тестов в Google Chrome
+Создан тестовый пользователь: ru/stellarburgers_1772199274020@ya.ru
+Пользователь удален. Статус: 202
+Запуск тестов в Google Chrome
+Создан тестовый пользователь: customer_1772199287653@gmail.com
+Пользователь удален. Статус: 202
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 52.876 s - in ru.tests.LoginTests
+[INFO] Running ru.tests.RegistrationTests
+Запуск тестов в Google Chrome
+Запуск тестов в Google Chrome
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.943 s - in ru.tests.RegistrationTests
+[DEBUG] Closing the fork 1 after saying GoodBye.
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:04 min
+[INFO] Finished at: 2026-02-27T16:35:03+03:00
+[INFO] ------------------------------------------------------------------------
+[DEBUG] Shutting down adapter factory; available factories [file-lock, rwlock-local, semaphore-local, noop]; available name mappers [discriminating, file-gav, file-hgav, file-static, gav, static]
+[DEBUG] Shutting down 'file-lock' factory
+[DEBUG] Shutting down 'rwlock-local' factory
+[DEBUG] Shutting down 'semaphore-local' factory
+[DEBUG] Shutting down 'noop' factory
