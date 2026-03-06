@@ -7,8 +7,6 @@ import org.junit.After;
 import org.junit.Assert;
 import org.junit.Before;
 import org.junit.Test;
-import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.WebDriverWait;
 import ru.base.BaseTest;
 import ru.clients.UserClient;
 import ru.pages.ForgotPasswordPage;
@@ -37,13 +35,14 @@ public class LoginTests extends BaseTest {
         Assert.assertEquals("Не удалось создать тестового пользователя",
                 200, response.statusCode());
 
-        accessToken = userClient.getAccessToken();
+        accessToken = response.jsonPath().getString("accessToken");
         System.out.println("Создан тестовый пользователь: " + testUser.getEmail());
+        System.out.println("Получен токен: " + accessToken);
     }
 
     @After
     public void deleteTestUser() {
-        if (accessToken != null) {
+        if (accessToken != null && !accessToken.isEmpty()) {
             Response deleteResponse = userClient.deleteUser(accessToken);
             System.out.println("Пользователь удален. Статус: " + deleteResponse.statusCode());
         }
@@ -95,9 +94,7 @@ public class LoginTests extends BaseTest {
 
         RegisterPage registerPage = new RegisterPage(driver);
         registerPage.clickLoginLink();
-
-        WebDriverWait wait = new WebDriverWait(driver, 10);
-        wait.until(ExpectedConditions.urlContains("/login"));
+        registerPage.waitForRedirectToLoginPage();  // ✅ Используем метод Page Object
 
         performLoginAndVerify();
     }
@@ -110,9 +107,7 @@ public class LoginTests extends BaseTest {
 
         ForgotPasswordPage forgotPasswordPage = new ForgotPasswordPage(driver);
         forgotPasswordPage.clickLoginLink();
-
-        WebDriverWait wait = new WebDriverWait(driver, 10);
-        wait.until(ExpectedConditions.urlContains("/login"));
+        forgotPasswordPage.waitForRedirectToLoginPage();  // ✅ Используем метод Page Object
 
         performLoginAndVerify();
     }

@@ -15,4 +15,9 @@ public class ForgotPasswordPage extends BasePage {
     public void clickLoginLink() {
         driver.findElement(loginLink).click();
     }
+
+    @Step("Ожидание перехода на страницу входа после клика по ссылке")
+    public void waitForRedirectToLoginPage() {
+        waitForUrlContains("/login");
+    }
 }

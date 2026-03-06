@@ -74,4 +74,9 @@ public class LoginPage extends BasePage {
     public void waitForLoginPageLoaded() {
         wait.until(ExpectedConditions.visibilityOfElementLocated(loginButton));
     }
+
+    @Step("Ожидание перехода на страницу входа")
+    public void waitForRedirectToLoginPage() {
+        waitForUrlContains("/login");
+    }
 }

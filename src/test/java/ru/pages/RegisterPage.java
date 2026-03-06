@@ -93,4 +93,9 @@ public class RegisterPage extends BasePage {
             return false;
         }
     }
+
+    @Step("Ожидание перехода на страницу входа после регистрации")
+    public void waitForRedirectToLoginPage() {
+        waitForUrlContains("/login");
+    }
 }
